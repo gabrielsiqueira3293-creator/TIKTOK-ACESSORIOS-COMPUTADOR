@@ -16,6 +16,7 @@ crédito**. O crédito só é gasto no passo 6, e só depois de o plano sair sem
 
 | Caminho | O que é |
 |---|---|
+| [fluxo-ugc-ia.pdf](fluxo-ugc-ia.pdf) | o fluxo explicado em PDF (texto em [fluxo-ugc-ia.md](fluxo-ugc-ia.md); refazer com `python3 ugc-ia/pdf/gerar_pdf.py`) |
 | [referencias.md](referencias.md) | análise das 4 referências e os defeitos que vamos evitar |
 | [formatos.md](formatos.md) | os 6 formatos (F1 demo, F2 antes × depois, F3 problema → solução, F4 comparação, F5 uso inesperado, F6 ASMR) e as regras de cena |
 | [cenario/biblia.md](cenario/biblia.md) | a mesa e as mãos fixas do perfil, com o prompt da imagem mestre |
