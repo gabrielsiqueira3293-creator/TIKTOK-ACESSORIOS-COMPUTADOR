@@ -19,6 +19,7 @@ DOCS = [
     ("01-pesquisa-produtos.md", "Pesquisa"),
     ("02-plano-seguidores-afiliado.md", "Plano"),
     ("03-roteiros.md", "Roteiros"),
+    ("04-roteiros-reais-tiktok-shop.md", "Roteiros reais do TikTok Shop"),
 ]
 SAIDA = PASTA / "estrategia-setup-tiktok.pdf"
 

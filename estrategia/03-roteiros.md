@@ -3,7 +3,7 @@
 Formato: TikTok 9:16, 12–35 s, gravado no celular na sua mesa. Cada roteiro traz **3 ganchos (A, B, C) com o
 mesmo corpo**: publique o A; se o vídeo ficar abaixo de 0,5× a sua mediana, regrave só os 3 primeiros
 segundos com o B, e depois com o C. Os ganchos seguem as fórmulas da skill `gancho-video` (id entre colchetes)
-e as 4 camadas dela: **fala · texto na tela · imagem**. O som é o do próprio produto (clique, luz, teclado).
+e as 4 camadas dela: **fala · texto na tela · imagem**. A estrutura com carrinho, usada depois do afiliado, está em [04-roteiros-reais-tiktok-shop.md](04-roteiros-reais-tiktok-shop.md). O som é o do próprio produto (clique, luz, teclado).
 
 Valores em R$ são **exemplo**: troque pelo que você pagou de verdade ou pelo preço do dia no TikTok Shop.
 
@@ -22,6 +22,8 @@ Valores em R$ são **exemplo**: troque pelo que você pagou de verdade ou pelo p
 - **C** [tela-produto] · "Olha o que essa barrinha faz." · tela: *PARTE 2* · imagem: close da barra no topo do monitor.
 - **Corpo (15 s):** instala em 10 s (prende no monitor, cabo USB), mostra que não reflete na tela, mostra temperatura de cor. Contador *R$ 90 / R$ 300*.
 - **CTA:** "Parte 3 amanhã: o mousepad que muda a mesa inteira."
+- **Versão carrinho** (depois do afiliado, mesmo material): abre no clique da luz (produto no 1º quadro) → instalação → sem reflexo / temperatura de cor → "R$ … hoje, com o cupom" → "Toca no carrinho aqui embaixo pra ver se o cupom ainda tá valendo." Corta 1 s depois.
+- **Vídeo extra antes deste:** unboxing "chegou a barra de luz" (abre a caixa, primeira impressão, "amanhã eu instalo").
 
 ## R3 · Parte 3: desk mat gigante
 - **A** [antes-depois] · "O item mais barato que mais muda um setup." · tela: *R$ 50 = OUTRA MESA* · imagem: mesa crua → desenrola o mousepad num movimento só.
@@ -29,6 +31,7 @@ Valores em R$ são **exemplo**: troque pelo que você pagou de verdade ou pelo p
 - **C** [comparacao] · "Mousepad pequeno ou gigante?" · tela: *PEQUENO × GIGANTE* · imagem: troca lado a lado.
 - **Corpo:** desenrolar, alisar, mouse deslizando, teclado em cima, plano aberto. Contador acumulado.
 - **CTA:** "Qual cor você teria escolhido? Comenta."
+- **Versão carrinho:** abre no tapete desenrolando → mouse deslizando, tamanho, borda costurada → "R$ … hoje" → "Toca no carrinho aqui embaixo, tem em X cores." Corta 1 s depois.
 
 ## R4 · Parte 4: cabos (satisfatório)
 - **A** [antes-depois] · (sem fala) · tela: *ESCONDI TODOS OS FIOS* · imagem: debaixo da mesa um ninho de fio → timelapse → limpo.
