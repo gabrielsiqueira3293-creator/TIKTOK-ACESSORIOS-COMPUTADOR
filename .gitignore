@@ -4,3 +4,4 @@ motor/execucoes/*/videos/
 motor/execucoes/*/imagens/
 motor/criativos/*/_html/
 motor/node_modules/
+__pycache__/
