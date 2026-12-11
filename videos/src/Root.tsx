@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition } from "remotion";
 import { Roteiro } from "./Roteiro";
+import { Ugc, UgcProps, duracaoUgc } from "./Ugc";
 import { FPS, H, RoteiroProps, W, duracaoTotal } from "./tipos";
 
 const padrao: RoteiroProps = {
@@ -15,7 +16,20 @@ const padrao: RoteiroProps = {
   ],
 };
 
+const ugcPadrao: UgcProps = {
+  id: "exemplo-ugc",
+  gancho: "isso deveria vir junto com todo monitor",
+  fim: "toca no carrinho aqui embaixo",
+  carrinho: true,
+  preco: null,
+  cenas: [
+    { id: "01", dur_s: 3, acao: "o dedo aperta o botão e a luz acende", foley: [{ nome: "botao", em_s: 1 }] },
+    { id: "02", dur_s: 3, acao: "plano aberto da mesa iluminada" },
+  ],
+};
+
 export const RemotionRoot: React.FC = () => (
+  <>
   <Composition
     id="Roteiro"
     component={Roteiro}
@@ -26,4 +40,15 @@ export const RemotionRoot: React.FC = () => (
     defaultProps={padrao}
     calculateMetadata={({ props }) => ({ durationInFrames: duracaoTotal(props.tomadas) })}
   />
+  <Composition
+    id="Ugc"
+    component={Ugc}
+    fps={FPS}
+    width={W}
+    height={H}
+    durationInFrames={180}
+    defaultProps={ugcPadrao}
+    calculateMetadata={({ props }) => ({ durationInFrames: duracaoUgc(props.cenas) })}
+  />
+  </>
 );

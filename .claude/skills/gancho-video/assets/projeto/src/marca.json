@@ -1,0 +1,14 @@
+{
+  "_leia": "Marca padrão (fictícia). Troque pelas cores da sua marca, ou passe --marca no render (aceita o marca.json do lowticket-clone, que tem os mesmos nomes de cor). Cores com significado: acao = bom/comprar, alerta = ruim/mito, destaque = marca-texto/selo.",
+  "nome": "Doce Conta",
+  "fonte_titulo": "Inter",
+  "cor": {
+    "tinta": "#0B1F3A",
+    "papel": "#F2F5FA",
+    "acao": "#10B981",
+    "acao_esc": "#047857",
+    "alerta": "#E5484D",
+    "destaque": "#F5B301",
+    "branco": "#FFFFFF"
+  }
+}

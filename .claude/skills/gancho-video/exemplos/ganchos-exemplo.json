@@ -1,0 +1,20 @@
+[
+  {"id": "ex-explosao", "abertura": "explosao", "finalidade": "anuncio", "fundo": "escuro",
+   "texto": "Tudo sobre o preço do seu doce em 6 mapas", "destaque": "6 mapas",
+   "imagens": ["exemplo/pagina-1.png", "exemplo/pagina-2.png", "exemplo/pagina-3.png", "exemplo/pagina-4.png", "exemplo/pagina-5.png", "exemplo/pagina-6.png"],
+   "selo": "6 mapas + planilha", "legenda": "Tudo sobre o preço do seu doce em 6 mapas"},
+  {"id": "ex-zoom-numero", "abertura": "zoom-numero", "finalidade": "reels", "fundo": "escuro",
+   "numero": "R$ 6", "rotulo": "de lucro num bolo de R$ 80", "texto": "Ninguém te conta isso:"},
+  {"id": "ex-carimbo", "abertura": "carimbo", "finalidade": "anuncio", "fundo": "claro",
+   "texto": "Cobrar o preço da concorrente é seguro?", "destaque": "seguro", "carimbo": "MITO", "carimbo_cor": "alerta",
+   "legenda": "Cobrar o preço da concorrente é seguro? Mito."},
+  {"id": "ex-produto-cursor", "abertura": "produto-cursor", "finalidade": "shorts", "fundo": "escuro",
+   "texto": "Olha o que acontece quando eu digito os ingredientes", "destaque": "ingredientes",
+   "imagem": "exemplo/planilha.png", "foco": [0.75, 0.73]},
+  {"id": "ex-pergunta", "abertura": "pergunta-digitada", "finalidade": "stories", "fundo": "claro",
+   "texto": "Você vende todo dia e o dinheiro some no fim do mês?", "destaque": "some"},
+  {"id": "ex-antes-depois", "abertura": "antes-depois", "finalidade": "anuncio", "fundo": "escuro",
+   "texto": "Preço no chute × preço na conta", "antes": {"texto": "R$ 60 e prejuízo"}, "depois": {"texto": "R$ 75 e R$ 30 de lucro"}},
+  {"id": "ex-feed-4x5", "abertura": "carimbo", "finalidade": "anuncio", "formato": "4x5", "fundo": "escuro",
+   "texto": "Doce caseiro dá pouco lucro?", "destaque": "lucro", "carimbo": "MITO"}
+]

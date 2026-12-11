@@ -1,0 +1,5 @@
+# Dependências dos scripts da skill higgsfield-genjutsu (Python 3.9+)
+# Também é preciso ter o ffmpeg (com ffprobe) instalado e no PATH.
+numpy>=1.24
+pillow>=10.0
+opencv-python-headless>=4.8

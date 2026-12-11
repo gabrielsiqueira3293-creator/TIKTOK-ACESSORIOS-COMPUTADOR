@@ -1,0 +1,34 @@
+# Ficha do produto: a ÚNICA fonte do que o vídeo pode mostrar e dizer.
+# Copie para produtos/<slug>.yaml. Tudo vem do anúncio no TikTok Shop ou do produto na sua mão.
+# O que não estiver aqui, a cena não mostra e a narração não fala.
+
+slug: meu-produto
+nome: Nome do produto como está no anúncio
+link: https://...                 # link do produto no TikTok Shop (afiliado)
+loja: nome da loja
+conferido_em: AAAA-MM-DD          # dia em que você conferiu preço e fotos
+preco_do_dia: null                # só o que aparece no anúncio nesse dia; null = não mostrar preço
+cupom: null
+
+fotos:                            # fotos reais (do anúncio ou suas); vão como referência em toda cena
+  - produtos/fotos/meu-produto-1.jpg
+
+aparencia:                        # descrição fiel, para o prompt (cor, material, tamanho, botões)
+  cor: ""
+  material: ""
+  tamanho: ""                     # com a medida do anúncio
+  detalhes: []                    # botões, luzes, encaixes, cabos: só os que existem
+
+descricao_en: >-                  # a mesma aparência em inglês, escrita olhando as fotos (vai direto no prompt)
+  ""
+
+funcoes:                          # o que ele FAZ e dá para mostrar em cena (uma por linha)
+  - ""
+
+nao_mostrar:                      # o que a IA tende a inventar e este produto NÃO tem
+  - logo ou marca no produto
+  - tela com texto legível
+
+nunca_dizer:                      # além da lista do nicho (motor/nichos/setup-tiktok.yaml)
+  - '"original" se não for da marca original'
+  - depoimento de uso ("comprei", "uso há meses")

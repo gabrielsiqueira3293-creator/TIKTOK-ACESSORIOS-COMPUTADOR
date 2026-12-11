@@ -1,2 +1,3 @@
-codigo,data,hora,roteiro,gancho,pilar,produto,duracao_s,views,pct_assistiu_ate_fim,novos_seguidores,cliques_produto,vendas,indice_vs_mediana,observacao
-ST-2026-12-org-001,,,R1,A,serie,,,,,,,,,
+codigo,data,hora,tipo,rotulo_ia,roteiro,gancho,pilar,produto,duracao_s,views,pct_assistiu_ate_fim,novos_seguidores,cliques_produto,vendas,indice_vs_mediana,observacao
+ST-2026-12-org-001,,,gravado,nao,R1,A,serie,,,,,,,,,
+ST-2026-12-ugc-001,,,ugc-ia,sim,UGC-barra-de-luz-F1,A,achado,barra-de-luz,,,,,,,,

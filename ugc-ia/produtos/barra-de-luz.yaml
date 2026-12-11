@@ -1,0 +1,41 @@
+# EXEMPLO de ficha. Tudo marcado CONFERIR vem do anúncio escolhido no TikTok Shop.
+slug: barra-de-luz
+nome: Barra de luz para monitor (CONFERIR nome do anúncio)
+link: CONFERIR
+loja: CONFERIR
+conferido_em: null
+preco_do_dia: null
+cupom: null
+
+fotos:
+  - produtos/fotos/barra-de-luz-1.jpg   # coloque aqui as fotos do anúncio (frente, encaixe, controle)
+
+aparencia:
+  cor: preta fosca (CONFERIR)
+  material: alumínio (CONFERIR)
+  tamanho: CONFERIR comprimento no anúncio
+  detalhes:
+    - presilha que apoia no topo do monitor (CONFERIR formato)
+    - cabo USB (CONFERIR se é USB-A ou USB-C)
+    - botão ou controle de toque (CONFERIR onde fica e como é)
+
+descricao_en: >-
+  CONFERIR olhando as fotos. Exemplo: a slim matte black monitor light bar resting on top of the monitor
+  with a small clip, a short USB cable running down the back, one round button on the right end.
+
+funcoes:
+  - prende no topo do monitor sem parafuso
+  - acende iluminando o teclado
+  - luz não reflete na tela
+  - muda de luz quente para fria   # CONFERIR se o modelo escolhido tem
+  - regula o brilho                 # CONFERIR
+
+nao_mostrar:
+  - logo ou marca na barra
+  - tela do monitor com texto legível
+  - controle sem fio, se o modelo não tiver
+
+nunca_dizer:
+  - '"original" se não for da marca original'
+  - depoimento de uso ("comprei", "uso há meses")
+  - promessa de saúde ("protege a vista", "acaba com a dor de cabeça")

@@ -1,0 +1,67 @@
+{
+  "_leia": "Regras do gancho por finalidade. A skill SEMPRE pergunta a finalidade antes de escrever. 'area_livre' = fração da tela (9:16) que a interface da plataforma cobre: o texto do gancho fica fora dela (valores aproximados; confira no app). 'pesos' entra na nota (nota.py). 'referencia' = faixa de mercado para comparar, nunca meta fixa: o que vale é o seu histórico no banco.",
+  "finalidades": {
+    "anuncio": {
+      "nome": "Anúncio pago (Meta: Reels, Stories e feed)",
+      "regras": [
+        "a maioria assiste sem som: o TEXTO NA TELA carrega o gancho sozinho; a fala reforça",
+        "quadro 0 já com o assunto (produto, número ou pergunta), nunca tela vazia ou logo grande",
+        "fala de até ~9 palavras (3 s); texto na tela de até 7 palavras",
+        "pacote de teste: o MESMO corpo com 3 a 5 ganchos (A–E), nome do anúncio = código-gancho-letra",
+        "política: sem afirmar característica pessoal sensível ('você está endividado?'), sem promessa de ganho, sem antes e depois de corpo",
+        "formatos: 9:16 (Reels/Stories) e 4:5 (feed), com a mesma abertura"
+      ],
+      "fala_max": 9, "texto_max": 7, "duracao_s": 3,
+      "area_livre": {"topo": 0.14, "base": 0.20, "lados": 0.06},
+      "pesos": {"frente": 0.25, "concreto": 0.30, "tensao": 0.15, "endereco": 0.15, "tamanho": 0.15},
+      "referencia": {"taxa_gancho": "25% a 35% (reproduções de 3 s ÷ impressões)", "retencao": "8% a 15% (ThruPlay ÷ reproduções de 3 s)"}
+    },
+    "reels": {
+      "nome": "Reels orgânico",
+      "regras": [
+        "fala e texto juntos nos primeiros 1,5 s; o movimento começa no quadro 0",
+        "LOOP: a última frase do vídeo devolve para a primeira (segunda visualização é alcance grátis)",
+        "tensão e curiosidade rendem mais que oferta; deixe a venda para o fim ou para a legenda",
+        "capa com o texto do gancho (o perfil mostra a capa no grid)"
+      ],
+      "fala_max": 10, "texto_max": 8, "duracao_s": 3,
+      "area_livre": {"topo": 0.14, "base": 0.22, "lados": 0.12},
+      "pesos": {"frente": 0.25, "concreto": 0.25, "tensao": 0.25, "endereco": 0.10, "tamanho": 0.15},
+      "referencia": {"retencao_3s": "60% a 70% dos que viram continuam depois de 3 s (Insights do Reels)"}
+    },
+    "stories": {
+      "nome": "Stories (o 1º da sequência)",
+      "regras": [
+        "o 1º story decide se a pessoa vê o resto: texto grande, uma ideia, e um motivo para tocar",
+        "chame o público pelo nome do problema ('quem é MEI, olha isso')",
+        "figurinha de enquete ou pergunta no 1º ou 2º story (resposta = alcance e conversa)",
+        "15 s por story; sem som também funciona"
+      ],
+      "fala_max": 10, "texto_max": 8, "duracao_s": 3,
+      "area_livre": {"topo": 0.14, "base": 0.18, "lados": 0.06},
+      "pesos": {"frente": 0.20, "concreto": 0.20, "tensao": 0.15, "endereco": 0.30, "tamanho": 0.15},
+      "referencia": {"conclusao": "a fração que vai do 1º ao último story da sequência"}
+    },
+    "shorts": {
+      "nome": "YouTube Shorts e TikTok",
+      "regras": [
+        "fala no quadro 0, sem vinheta, sem logo, sem 'oi gente'",
+        "legenda queimada palavra por palavra",
+        "TikTok cobre a lateral direita (botões) e a base (texto): fique no centro-esquerda",
+        "loop ajuda como no Reels; no Shorts, o título do vídeo também é gancho"
+      ],
+      "fala_max": 10, "texto_max": 8, "duracao_s": 3,
+      "area_livre": {"topo": 0.12, "base": 0.25, "lados": 0.15},
+      "pesos": {"frente": 0.30, "concreto": 0.25, "tensao": 0.20, "endereco": 0.10, "tamanho": 0.15},
+      "referencia": {"retencao": "a curva de retenção do YouTube Studio / TikTok Analytics no segundo 3"}
+    },
+    "outro": {
+      "nome": "Outro uso (perguntar qual e anotar no banco)",
+      "regras": ["pergunte onde o vídeo vai passar, se tem som e quanto tempo a pessoa tem para decidir; adapte das finalidades acima"],
+      "fala_max": 10, "texto_max": 8, "duracao_s": 3,
+      "area_livre": {"topo": 0.12, "base": 0.18, "lados": 0.06},
+      "pesos": {"frente": 0.25, "concreto": 0.25, "tensao": 0.20, "endereco": 0.15, "tamanho": 0.15},
+      "referencia": {}
+    }
+  }
+}

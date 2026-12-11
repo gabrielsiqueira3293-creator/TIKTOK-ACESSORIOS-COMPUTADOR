@@ -1,0 +1,93 @@
+{
+  "id": "UGC-barra-de-luz-F1",
+  "produto": "barra-de-luz",
+  "formato": "F1",
+  "cenario": "mestre-noite",
+  "_nota": "Prompts em inglês (os modelos seguem melhor). 'funcao' tem que ser igual a uma linha de funcoes da ficha do produto.",
+  "ganchos": {
+    "A": {
+      "texto": "isso deveria vir junto com todo monitor"
+    },
+    "B": {
+      "texto": "setup escuro? 1 clique resolve"
+    },
+    "C": {
+      "texto": "menos de {preco}",
+      "precisa_preco": true
+    }
+  },
+  "cenas": [
+    {
+      "id": "01",
+      "dur_s": 3,
+      "acao": "quarto escuro; o dedo aperta o botão da barra no topo do monitor e a luz acende sobre o teclado",
+      "funcao": "acende iluminando o teclado",
+      "contato_s": 1.0,
+      "primeiro_quadro": "Dark room at night, the light bar on top of the monitor is off, the desk is barely visible in dim blue ambient light, no hands yet.",
+      "prompt": "Dark room at night, only the desk visible. A hand enters from the bottom edge, the index finger presses the button on the light bar mounted on top of the monitor; at the exact moment the finger touches the button, the light bar turns on and casts warm light down onto the white keyboard. One continuous take, static camera.",
+      "foley": [
+        {
+          "nome": "botao",
+          "em_s": 1.0
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "dur_s": 3,
+      "acao": "as duas mãos encaixam a barra no topo do monitor, sem parafuso",
+      "funcao": "prende no topo do monitor sem parafuso",
+      "contato_s": 1.8,
+      "primeiro_quadro": "Close-up of the top edge of the monitor, both hands holding the light bar just above it, about to place it.",
+      "prompt": "Close-up of the top edge of the monitor. Both hands hold the light bar and rest its clip on top of the monitor until it sits flat and stable; hands let go and the bar stays in place. One continuous take, static camera.",
+      "foley": [
+        {
+          "nome": "clique-mouse",
+          "em_s": 1.8,
+          "volume": 0.6
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "dur_s": 3,
+      "acao": "close na tela ligada: a luz cai no teclado e não reflete no monitor",
+      "funcao": "luz não reflete na tela",
+      "primeiro_quadro": "Medium close-up of the monitor (screen out of focus) and the keyboard below, lit warmly by the light bar.",
+      "prompt": "Medium close-up of the monitor screen (out of focus, no readable text) and the keyboard below. The light bar lights the keyboard and desk; the screen shows no glare or reflection of the light. Slow gentle push-in.",
+      "seta": {
+        "x": 0.5,
+        "y": 0.42,
+        "em_s": 0.6
+      }
+    },
+    {
+      "id": "04",
+      "dur_s": 3,
+      "acao": "o dedo desliza no controle e a luz passa de quente para fria",
+      "funcao": "muda de luz quente para fria",
+      "contato_s": 0.6,
+      "primeiro_quadro": "Close-up of the light bar control with a fingertip resting on it, warm yellow light on the keyboard.",
+      "prompt": "Close-up of the light bar control. A fingertip touches the control and slides; the light color shifts smoothly from warm yellow to cool white on the keyboard. The finger stays in contact while the color changes. One continuous take.",
+      "foley": [
+        {
+          "nome": "botao-macio",
+          "em_s": 0.6
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "dur_s": 2.5,
+      "acao": "plano aberto da mesa iluminada; a mão sai pela borda de baixo",
+      "funcao": null,
+      "primeiro_quadro": "Wide shot of the whole desk at night lit only by the light bar, one hand resting on the keyboard.",
+      "prompt": "Wide shot of the whole desk at night lit only by the light bar, cozy and clean. The hand moves away and exits through the bottom edge of the frame. Static camera."
+    }
+  ],
+  "fim": {
+    "serie": "segue pra ver o próximo achado da mesa",
+    "carrinho": "toca no carrinho aqui embaixo"
+  },
+  "narracao": null
+}

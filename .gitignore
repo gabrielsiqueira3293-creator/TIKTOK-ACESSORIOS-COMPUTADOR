@@ -5,3 +5,9 @@ motor/execucoes/*/imagens/
 motor/criativos/*/_html/
 motor/node_modules/
 __pycache__/
+
+# UGC de IA: gerações (vídeos pesados) e fotos dos anúncios (são do vendedor; o repositório é público)
+ugc-ia/geracoes/*
+!ugc-ia/geracoes/.gitkeep
+ugc-ia/produtos/fotos/*
+!ugc-ia/produtos/fotos/.gitkeep
