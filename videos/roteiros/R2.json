@@ -1,0 +1,21 @@
+{
+  "id": "R2",
+  "titulo": "Parte 2: barra de luz",
+  "parte": 2,
+  "meta": 300,
+  "gasto_inicial": 0,
+  "_valores": "R$ 90 é exemplo: troque pelo que você pagou",
+  "ganchos": {
+    "A": { "desc": "quarto escuro; a mão aperta o botão da barra e a luz acende sobre o teclado", "textos": [{ "em_s": 0, "texto": "Antes" }, { "em_s": 1.3, "texto": "Depois" }], "fala": null, "sons": [{ "nome": "clique", "em_s": 1.2, "volume": 0.7 }] },
+    "B": { "desc": "a mesma virada de luz (escuro → luz acende)", "textos": [{ "em_s": 0, "texto": "R$ 90" }], "fala": "Noventa reais e olha a *diferença.*", "sons": [{ "nome": "clique", "em_s": 1.2, "volume": 0.7 }] },
+    "C": { "desc": "close da barra no topo do monitor, a mão liga", "textos": [{ "em_s": 0, "texto": "Parte 2" }], "fala": "Olha o que essa barrinha *faz.*", "sons": [{ "nome": "clique", "em_s": 1.5, "volume": 0.7 }] }
+  },
+  "tomadas": [
+    { "id": "01", "desc": "gancho (veja ganchos)", "dur_s": 3, "transicao": "corte" },
+    { "id": "02", "desc": "mãos prendendo a barra no topo do monitor e ligando o cabo USB", "dur_s": 4, "textos": [{ "em_s": 0, "texto": "Prende no monitor" }], "fala": "Prende no monitor, liga no USB e pronto." },
+    { "id": "03", "desc": "close na tela ligada: a luz não reflete no monitor", "dur_s": 3, "textos": [{ "em_s": 0, "texto": "Não reflete na tela" }], "fala": "Não reflete na *tela,*" },
+    { "id": "04", "desc": "a mão girando o controle: luz quente → fria", "dur_s": 3, "textos": [{ "em_s": 0, "texto": "Quente ou fria" }], "fala": "e dá pra escolher luz quente ou fria." },
+    { "id": "05", "desc": "plano aberto do setup com a barra ligada, quarto escuro", "dur_s": 3, "gasto": 90, "textos": [{ "em_s": 0, "texto": "Item 1: luz ✓" }], "fala": "Gastei noventa reais." },
+    { "id": "06", "desc": "o mesmo plano, a câmera desce até a mesa vazia (onde vai o mousepad)", "dur_s": 3, "textos": [{ "em_s": 0, "texto": "Parte 3 amanhã" }], "fala": "Amanhã: o mousepad que muda a mesa *inteira.*" }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "R1",
+  "titulo": "Parte 1: o antes",
+  "parte": 1,
+  "meta": 300,
+  "gasto_inicial": 0,
+  "_valores": "R$ são exemplo: troque pela sua meta real",
+  "ganchos": {
+    "A": { "desc": "plano aberto da mesa bagunçada, só a luz do teto, celular parado", "textos": [{ "em_s": 0, "texto": "Setup com R$ 0" }], "fala": "Essa é a minha mesa. Vou transformar ela gastando *pouco.*" },
+    "B": { "desc": "zoom devagar nos fios embolados atrás do monitor", "textos": [{ "em_s": 0, "texto": "A mesa mais feia do TikTok?" }], "fala": "Se a sua mesa também é assim, *acompanha.*" },
+    "C": { "desc": "sua mão colocando uma nota/valor escrito em cima da mesa", "textos": [{ "em_s": 0, "texto": "Meta: R$ 300" }], "fala": "Aposto que eu deixo essa mesa bonita com menos de *trezentos* reais." }
+  },
+  "tomadas": [
+    { "id": "01", "desc": "gancho (veja ganchos)", "dur_s": 3, "transicao": "corte" },
+    { "id": "02", "desc": "close nos fios soltos embaixo e atrás da mesa", "dur_s": 2, "textos": [{ "em_s": 0, "texto": "Fio pra todo lado" }], "fala": "Fio pra todo lado," },
+    { "id": "03", "desc": "a mesa com a luz do teto: sombra em cima do teclado", "dur_s": 2, "textos": [{ "em_s": 0, "texto": "Luz horrível" }], "fala": "luz horrível," },
+    { "id": "04", "desc": "coisas espalhadas na mesa (carregador, papel, copo)", "dur_s": 2, "textos": [{ "em_s": 0, "texto": "Tudo espalhado" }], "fala": "e tudo espalhado." },
+    { "id": "05", "desc": "plano aberto da mesa de novo, câmera subindo devagar", "dur_s": 4, "textos": [{ "em_s": 0, "texto": "Luz · mousepad · cabos · suporte" }], "fala": "Nas próximas partes: luz, mousepad, cabos e suporte." },
+    { "id": "06", "desc": "você apontando para a mesa (ou só a mão) e olhando para a câmera", "dur_s": 3, "textos": [{ "em_s": 0, "texto": "Parte 2 amanhã" }], "fala": "Me segue que amanhã sai a *parte 2.*" }
+  ]
+}

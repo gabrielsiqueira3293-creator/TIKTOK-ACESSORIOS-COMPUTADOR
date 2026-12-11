@@ -1,0 +1,20 @@
+{
+  "id": "R3",
+  "titulo": "Parte 3: desk mat gigante",
+  "parte": 3,
+  "meta": 300,
+  "gasto_inicial": 90,
+  "_valores": "R$ 50 e o total são exemplo: troque pelo que você pagou",
+  "ganchos": {
+    "A": { "desc": "mesa crua; a mão desenrola o mousepad gigante num movimento só", "textos": [{ "em_s": 0, "texto": "R$ 50 = outra mesa" }], "fala": "O item mais barato que mais muda um *setup.*" },
+    "B": { "desc": "close no arranhado da mesa; o tapete entra cobrindo", "textos": [{ "em_s": 0, "texto": "Mesa feia? Isso resolve" }], "fala": "Se a sua mesa é de MDF arranhado, não troca a *mesa.*" },
+    "C": { "desc": "lado a lado: mousepad pequeno, depois o gigante no mesmo lugar", "textos": [{ "em_s": 0, "texto": "Pequeno × gigante" }], "fala": "Mousepad pequeno ou *gigante?*" }
+  },
+  "tomadas": [
+    { "id": "01", "desc": "gancho (veja ganchos)", "dur_s": 3, "transicao": "corte" },
+    { "id": "02", "desc": "as duas mãos alisando o tapete do centro para as pontas", "dur_s": 2.5, "fala": "Desenrola, alisa," },
+    { "id": "03", "desc": "close do mouse deslizando de um lado ao outro do tapete", "dur_s": 3, "textos": [{ "em_s": 0, "texto": "O mouse desliza" }], "fala": "o mouse desliza," },
+    { "id": "04", "desc": "teclado e monitor no lugar, plano aberto de cima", "dur_s": 3, "gasto": 140, "textos": [{ "em_s": 0, "texto": "Cobre a mesa inteira" }], "fala": "e cobre os arranhões da mesa." },
+    { "id": "05", "desc": "plano aberto com a barra de luz ligada e o tapete, mão apontando a cor", "dur_s": 3, "textos": [{ "em_s": 0, "texto": "Qual cor você escolheria?" }], "fala": "Qual cor você teria escolhido? *Comenta.*" }
+  ]
+}
