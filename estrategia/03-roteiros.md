@@ -74,8 +74,8 @@ Valores em R$ são **exemplo**: troque pelo que você pagou de verdade ou pelo p
 
 ## R10 · Parte final do mês: quanto gastei
 - **A** [reveal] · "30 dias atrás a minha mesa era isso." · tela: *DIA 1 → DIA 30* · imagem: foto do dia 1 em tela cheia, transição para hoje.
-- **B** [simulacao] · "Somei tudo que eu gastei no setup." · tela: *TOTAL: R$ ___* · imagem: lista dos itens com preço aparecendo.
-- **C** [antes-depois] · (sem fala) · tela: *R$ 0 → R$ ___* · imagem: transição em um movimento.
+- **B** [simulacao] · "Somei tudo que eu gastei no setup." · tela: *TOTAL: R$ …* · imagem: lista dos itens com preço aparecendo.
+- **C** [antes-depois] · (sem fala) · tela: *R$ 0 → R$ …* · imagem: transição em um movimento.
 - **Corpo:** cada item com o preço, o que valeu mais e o que você não compraria de novo (honestidade = confiança para quando vier o carrinho).
 - **CTA:** "Fixei a playlist com todas as partes. Me segue pra temporada 2."
 

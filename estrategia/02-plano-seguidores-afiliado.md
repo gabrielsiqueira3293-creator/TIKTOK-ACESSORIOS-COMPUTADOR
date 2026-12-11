@@ -22,7 +22,7 @@ liberar, esses mesmos itens viram o carrinho amarelo, e a audiência já confia 
 
 ## 2. Perfil (dia 0)
 
-- **Nome:** curto e com a palavra setup (ex.: "Setup de R$ 500", "Setup do <seu nome>"). Escolha você.
+- **Nome:** curto e com a palavra setup (ex.: "Setup de R$ 500", "Setup do [seu nome]"). Escolha você.
 - **Bio:** promessa da série em 1 linha + "parte nova todo dia". Ex.: *Montando o setup dos sonhos gastando
   pouco · parte nova todo dia*.
 - **Foto:** a mesa (ou você na mesa) com luz ligada.
