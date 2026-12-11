@@ -1,0 +1,38 @@
+{
+ "teste-abo": {
+  "nome": "teste-abo",
+  "automatizado": true,
+  "budgetMode": "ABO",
+  "descricao": "2 conjuntos com orçamento próprio (aberto Advantage+ e interesses salvos), todas as variações gancho × CTA; é o padrão do campanha.py montar --modo teste"
+ },
+ "escala-cbo": {
+  "nome": "escala-cbo",
+  "automatizado": true,
+  "budgetMode": "CBO",
+  "descricao": "1 conjunto aberto só com os anúncios vencedores, orçamento na campanha = CPA alvo × 50 ÷ 7; campanha.py montar --modo escala --anuncios COD1,COD2"
+ },
+ "guia-ancora": {
+  "nome": "guia-ancora",
+  "automatizado": "use teste-abo com 5+ ganchos",
+  "fonte": "modelo observado em ofertas que estavam escalando (exemplo)",
+  "descricao": "1 oferta barata com preço-âncora e bônus; muitos ganchos (o concorrente roda 30 anúncios e até 13 versões); ganchos novos toda semana"
+ },
+ "decisao-planilha": {
+  "nome": "decisao-planilha",
+  "automatizado": "use teste-abo",
+  "fonte": "modelo observado em ofertas que estavam escalando (exemplo)",
+  "descricao": "planilha que responde uma decisão com data; poucos anúncios de vida longa (o concorrente roda o mesmo vídeo há 159 dias); conjunto de contadores + aberto"
+ },
+ "portfolio-segmentos": {
+  "nome": "portfolio-segmentos",
+  "automatizado": false,
+  "fonte": "modelo observado em ofertas que estavam escalando (exemplo)",
+  "descricao": "1 conjunto por segmento (salão, academia, oficina, clínica…) com o criativo daquele segmento, até 5; precisa de criativos com o segmento no nome — por enquanto, ajustar os conjuntos à mão no campanha.json"
+ },
+ "conteudo-palavra": {
+  "nome": "conteudo-palavra",
+  "automatizado": false,
+  "fonte": "modelo observado em ofertas que estavam escalando (exemplo)",
+  "descricao": "anúncio que ensina 1 ponto + 'comente PALAVRA' → direct; objetivo Engajamento ou mensagens; exige automação de direct (ManyChat ou similar)"
+ }
+}

@@ -1,0 +1,88 @@
+{
+  "atualizado_em": "2026-11-25 01:22",
+  "objetivos": {
+    "OUTCOME_SALES": {
+      "metas": [
+        "OFFSITE_CONVERSIONS",
+        "VALUE"
+      ],
+      "botoes": [
+        "SHOP_NOW",
+        "BUY_NOW",
+        "ORDER_NOW",
+        "LEARN_MORE",
+        "SIGN_UP",
+        "SUBSCRIBE",
+        "GET_OFFER",
+        "DOWNLOAD",
+        "CONTACT_US",
+        "SEND_MESSAGE",
+        "GET_QUOTE",
+        "APPLY_NOW",
+        "BOOK_TRAVEL",
+        "SEE_MENU"
+      ],
+      "botao_padrao": "SHOP_NOW"
+    },
+    "OUTCOME_AWARENESS": {
+      "metas": [
+        "REACH",
+        "IMPRESSIONS",
+        "THRUPLAY",
+        "TWO_SECOND_CONTINUOUS_VIDEO_VIEWS"
+      ],
+      "botoes": [
+        "NO_BUTTON",
+        "LEARN_MORE",
+        "WATCH_MORE",
+        "GET_OFFER",
+        "CONTACT_US",
+        "SEE_MENU",
+        "BOOK_TRAVEL"
+      ],
+      "botao_padrao": "LEARN_MORE"
+    },
+    "OUTCOME_TRAFFIC": {
+      "metas": [
+        "LINK_CLICKS",
+        "LANDING_PAGE_VIEWS",
+        "REACH",
+        "IMPRESSIONS"
+      ],
+      "botoes": [
+        "LEARN_MORE",
+        "SHOP_NOW",
+        "SIGN_UP",
+        "SUBSCRIBE",
+        "ORDER_NOW",
+        "DOWNLOAD",
+        "BOOK_TRAVEL",
+        "SEE_MENU",
+        "APPLY_NOW",
+        "CONTACT_US",
+        "GET_QUOTE",
+        "GET_OFFER"
+      ],
+      "botao_padrao": "LEARN_MORE"
+    },
+    "OUTCOME_ENGAGEMENT": {
+      "metas": [
+        "POST_ENGAGEMENT",
+        "THRUPLAY",
+        "TWO_SECOND_CONTINUOUS_VIDEO_VIEWS"
+      ],
+      "botoes": [
+        "NO_BUTTON",
+        "LIKE_PAGE",
+        "LEARN_MORE",
+        "WATCH_MORE",
+        "SEND_MESSAGE",
+        "GET_OFFER",
+        "SEE_MENU",
+        "CONTACT_US"
+      ],
+      "botao_padrao": "LEARN_MORE"
+    }
+  },
+  "nao_suportado": "Objetivo Leads (formulário instantâneo) ainda não é criado pelo ADSON."
+}

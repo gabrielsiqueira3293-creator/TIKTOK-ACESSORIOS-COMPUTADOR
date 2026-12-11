@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Relatório de mercado · {{ m.tema }}</title><link rel="stylesheet" href="{{ css }}"></head>
+<body>
+<section class="capa">
+  <img class="logo" src="{{ logo }}" alt="">
+  <span class="kicker">Relatório de mercado · {{ cfg.nome or m.nicho }}</span>
+  <h1>{{ m.tema }}</h1>
+  <p class="meta">Período: últimos {{ m.dias }} dias · gerado em {{ m.criado_em[:10] }} · execução <span class="mono">{{ m.id }}</span>
+    · trilhos: {{ m.trilhos|join(" e ") }} · {{ "%g"|format(creditos) }} créditos do Manifold</p>
+  <p class="legenda"><span class="b medido">medido</span> número coletado da plataforma
+    <span class="b inferido">inferido</span> conclusão nossa a partir dos dados
+    <span class="b indisp">indisponível</span> a plataforma não publica</p>
+</section>
+
+{% if sintese %}<section><h2>Resumo</h2>{{ sintese|safe }}</section>{% endif %}
+
+{% if ofertas %}
+<section>
+  <h2>Anúncios: as ofertas que estão no ar</h2>
+  <p class="meta">Variações agrupadas por anunciante + destino. <span class="b medido">medido</span> dias no ar, anúncios e ativos
+    <span class="b inferido">inferido</span> vencedor = no ar há {{ (cfg.alertas or {}).anuncio_dias or 30 }}+ dias, ativo e com 3+ variações.
+    <span class="b indisp">indisponível</span> gasto, impressões e resultado (a Biblioteca não mostra para anúncios comerciais no Brasil).</p>
+  <table>
+    <tr><th>#</th><th>Anunciante</th><th>Destino</th><th>Anúncios (ativos)</th><th>Dias no ar</th><th>Formatos</th><th>Vencedor</th></tr>
+    {% for o in ofertas %}
+    <tr><td>{{ o.pos }}</td><td>{{ o.anunciante }}</td><td>{{ o.tipo_destino }}<br><a href="{{ o.destino }}">{{ o.destino[:60] }}</a></td>
+      <td>{{ o.n_anuncios }} ({{ o.n_ativos }})</td><td>{{ o.dias_max }}</td><td>{{ o.formatos }}</td>
+      <td><span class="b {{ 'sim' if o.vencedor == 'sim' else 'nao' }}">{{ o.vencedor }}</span></td></tr>
+    {% endfor %}
+  </table>
+</section>
+{% endif %}
+
+{% if ofertas_detalhe %}
+<section>
+  <h2>Ofertas que estão escalando</h2>
+  <p class="meta">Lido na página de destino de cada oferta escolhida. Preço, bônus e garantia são <span class="b medido">medidos</span> no texto da página;
+    "promessa" e "funil" são <span class="b inferido">leitura nossa</span>.</p>
+  {% for k, o in ofertas_detalhe.items() %}
+  <div class="cartao">
+    <h3>{{ o.anunciante or k }}</h3>
+    {% if o.lida %}
+      {% if o.promessa %}<p><b>Promessa:</b> {{ o.promessa }}</p>{% endif %}
+      <div class="numeros">
+        <span>Preço(s): <b>{{ (o.precos or [])[:4]|join(" · ") or "—" }}</b></span>
+        {% for d in o.de_por or [] %}<span>de {{ d.de }} por <b>{{ d.por }}</b></span>{% endfor %}
+        <span>Bônus: <b>{{ o.bonus }}</b></span>
+        <span>Garantia: <b>{{ (o.garantia_dias ~ " dias") if o.garantia_dias else "—" }}</b></span>
+        <span>Checkout: <b>{{ (o.plataformas or [])|join(", ") or "—" }}</b></span>
+        <span>Planos: <b>{{ o.planos or "1" }}</b></span>
+      </div>
+      <p><b>Funil:</b> {{ o.funil }}{% if o.order_bump %} · order bump: {{ o.order_bump|join(", ") }}{% endif %}
+        {% if o.urgencia %} · urgência: {{ o.urgencia|join(", ") }}{% endif %}{% if o.entrega %} · entrega: {{ o.entrega|join(", ") }}{% endif %}</p>
+      <p class="meta">{{ o.destino }}</p>
+    {% else %}
+      <p class="meta">Não lida: {{ o.motivo }} · {{ o.destino }}</p>
+    {% endif %}
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if reels %}
+<section>
+  <h2>Reels que mais performaram</h2>
+  <p class="meta"><span class="b medido">medido</span> visualizações, curtidas, comentários, data e duração.
+    <span class="b inferido">calculado</span> índice do perfil = views ÷ mediana do próprio perfil; índice de seguidores = (views ÷ seguidores) ÷ mediana do conjunto.
+    <span class="b indisp">indisponível</span> salvamentos e compartilhamentos.</p>
+  <table>
+    <tr><th>#</th><th>Perfil</th><th>Data</th><th>Views</th><th>Índice perfil</th><th>Índice seg.</th><th>Duração</th><th>Primeira linha</th></tr>
+    {% for r in reels %}
+    <tr><td>{{ r.pos }}</td><td>@{{ r.perfil }}</td><td>{{ r.data }} {{ r.hora }}</td><td>{{ r.visualizacoes|milhar }}</td>
+      <td>{{ r.indice_perfil }}</td><td>{{ r.indice_seguidores }}</td><td>{{ r.duracao_s }} s</td>
+      <td><a href="{{ r.link }}">{{ r.primeira_linha[:80] }}</a></td></tr>
+    {% endfor %}
+  </table>
+</section>
+{% endif %}
+
+{% if perfis %}
+<section>
+  <h2>Perfis que mais performam</h2>
+  <table>
+    <tr><th>Perfil</th><th>Seguidores</th><th>Mediana de views</th><th>Views/seguidor</th><th>Fora da curva</th><th>Seguir?</th><th>Origem</th></tr>
+    {% for p in perfis %}
+    <tr><td>@{{ p.perfil }}<br><span class="meta">{{ p.nome }}</span></td><td>{{ p.seguidores|milhar }}</td><td>{{ p.mediana_views|milhar }}</td>
+      <td>{{ p.views_por_seguidor }}</td><td>{{ p.fora_da_curva }}</td>
+      <td><span class="b {{ 'sim' if p.seguir == 'sim' else 'nao' }}">{{ p.seguir }}</span></td><td>{{ p.origem }}</td></tr>
+    {% endfor %}
+  </table>
+</section>
+{% endif %}
+
+{% if noticias %}<section><h2>Notícias e assuntos em alta</h2>{{ noticias|safe }}</section>{% endif %}
+
+{% if analises %}
+<section>
+  <h2>Análise de cada item escolhido</h2>
+  {% for a in analises %}
+  <article class="item">
+    <div class="topo-item"><h3>{{ loop.index }}. {{ a.titulo }}</h3><span class="kicker">{{ "anúncio" if a.trilho == "ads" else "Reels" }}</span></div>
+    <p class="meta">{{ (a.fonte or {}).autor }} · {{ (a.fonte or {}).data }} · <a href="{{ (a.fonte or {}).link }}">{{ (a.fonte or {}).link }}</a>
+      · análise {{ "com vídeo (visual)" if a.nivel == "visual" else "de texto (sem o arquivo de vídeo)" }}</p>
+    <div class="numeros">{% for k, v in ((a.fonte or {}).metricas or {}).items() %}<span>{{ k|replace("_", " ") }}: <b>{{ v }}</b></span>{% endfor %}</div>
+
+    <h4>Gancho</h4>
+    <p><b>{{ (a.gancho or {}).tipo }}</b></p>
+    {% if (a.gancho or {}).fala %}<div class="fala">{{ a.gancho.fala }}</div>{% endif %}
+    {% if (a.gancho or {}).texto_tela %}<p>Texto na tela: {{ a.gancho.texto_tela }}</p>{% endif %}
+    {% if (a.gancho or {}).primeira_imagem %}<p>Primeira imagem: {{ a.gancho.primeira_imagem }}</p>{% endif %}
+
+    {% if a.estrutura %}
+    <h4>Estrutura</h4>
+    <table><tr><th style="width:18%">Quando</th><th>O que acontece</th></tr>
+      {% for e in a.estrutura %}<tr><td>{{ e.tempo }}</td><td>{{ e.o_que_acontece }}</td></tr>{% endfor %}</table>
+    {% endif %}
+
+    <div class="grade">
+      <div>
+        <h4>CTA</h4>
+        <p>{{ (a.cta or {}).tipo }} · {{ (a.cta or {}).onde }}<br>"{{ (a.cta or {}).como }}"</p>
+      </div>
+      <div>
+        <h4>Visual</h4>
+        {% set v = a.visual or {} %}
+        <p>{{ v.formato }}{% if v.ritmo %} · {{ v.ritmo }}{% endif %}{% if v.legendas %} · legendas: {{ v.legendas }}{% endif %}
+          {% if v.objetos %}<br>Objetos: {{ v.objetos|join(", ") }}{% endif %}{% if v.estilo %}<br>{{ v.estilo }}{% endif %}
+          {% if v.ia %}<br>Feito com IA: {{ v.ia }}{% endif %}</p>
+      </div>
+    </div>
+
+    {% if a.copy %}<h4>Copy</h4><p>{{ (a.copy or {}).legenda }}</p>{% endif %}
+
+    {% if a.por_que %}
+    <h4>Por que funcionou</h4>
+    <ul>{% for p in a.por_que %}<li><span class="b {{ 'medido' if p.tipo == 'medido' else 'inferido' }}">{{ p.tipo }}</span> {{ p.motivo }}
+      {% if p.evidencia %}<span class="meta">— {{ p.evidencia }}</span>{% endif %}</li>{% endfor %}</ul>
+    {% endif %}
+
+    {% if a.quando %}<h4>Quando e em que contexto</h4><p>{{ a.quando.data }} · {{ a.quando.contexto }}</p>{% endif %}
+    {% if a.noticias %}<h4>Notícias relacionadas</h4><ul>{% for n in a.noticias %}<li>{{ n.titulo }} · {{ n.fonte }} ({{ n.data }})</li>{% endfor %}</ul>{% endif %}
+    {% if a.oferta and a.oferta.promessa %}<h4>Oferta</h4><p>{{ a.oferta.promessa }} · {{ (a.oferta.precos or [])|join(" / ") }}</p>{% endif %}
+    {{ a._html_extra|safe }}
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+
+<section class="notas">
+  <h2>O que é medido e o que não é</h2>
+  <ul>
+    <li>Instagram: visualizações, curtidas, comentários, data, duração, legenda e seguidores são medidos. Salvamentos e compartilhamentos só o dono da conta vê: aparecem como indisponíveis.</li>
+    <li>Biblioteca de Anúncios: datas de exibição, se está ativo, versões, texto, formato e destino são medidos. Gasto, impressões e resultado não são publicados para anúncios comerciais no Brasil; "vencedor" é inferência por tempo no ar e variações.</li>
+    <li>Páginas de oferta: preço, bônus e garantia vêm do texto da página no dia da coleta e podem mudar.</li>
+    <li>Análise "de texto" usa legenda e transcrição da fala; a análise visual (primeira imagem, texto na tela, cenas) só existe quando o arquivo de vídeo está disponível.</li>
+  </ul>
+</section>
+</body>
+</html>

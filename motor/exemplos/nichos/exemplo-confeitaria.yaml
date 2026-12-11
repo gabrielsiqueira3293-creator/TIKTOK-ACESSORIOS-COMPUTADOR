@@ -1,0 +1,97 @@
+# EXEMPLO FICTÍCIO (planilhas para confeitaria caseira). Copie para motor/nichos/confeitaria.yaml para testar.
+# Modelo para um nicho novo. Copie para motor/nichos/<nicho>.yaml, preencha e rode:
+#   python3 motor/lib/execucao.py nova --nicho <nicho> --tema "o que viralizou essa semana"
+# Campos obrigatórios: nicho, nome, codigo, busca.palavras_chave, publico, tom, ofertas, nunca_dizer, limites.
+
+nicho: confeitaria
+nome: Confeitaria em casa
+codigo: CF                      # 2 a 3 letras; vira o começo dos códigos de rastreio
+
+perfis_meus:
+  principal: doce.planilha.exemplo
+  low_ticket: []
+
+busca:
+  pais: BR
+  palavras_chave: [precificação de doces, planilha confeitaria, quanto cobrar bolo]
+  hashtags: [confeitaria, precificacao]
+  perfis_semente: []              # perfis públicos do nicho que você acompanha
+  perfis_candidatos: []
+  anunciantes_semente: []       # - {id: "id da página na Biblioteca", nome: "Nome"}
+  excluir_anunciantes: []
+  termos_relevancia: [confeitaria, doce, bolo, precificação]
+
+publico:
+  quem: confeiteira que vende de casa e não sabe se tem lucro
+  dores: [cobra barato demais, não sabe o custo da receita, vende muito e sobra pouco]
+  nivel: iniciante em finanças, usa o celular para tudo
+
+tom:
+  descricao: próxima, direta, com conta de verdade
+  exemplos: ["Esse bolo de R$ 80 te dá quanto de lucro?"]
+
+ofertas:
+  - {nome: Planilha de Precificação, tipo: low_ticket, preco: 37, url: "https://meusite.exemplo.com/"}
+
+nunca_dizer: ["lucro garantido", "fique rica"]
+selos: ["Simulação ilustrativa"]
+politica_meta:
+  termos_risco: [garantido, renda extra]
+  regras: [Nada de promessa de resultado financeiro.]
+
+limites:
+  creditos_por_execucao: 60
+  creditos_por_mes: 230
+  perfis_max: 8
+  paginas_reels_por_perfil: 1
+  palavras_por_execucao: 3
+  paginas_por_palavra: 1
+  anunciantes_max: 5
+  transcricoes_max: 8
+  comentarios_max: 3
+  validade_cache_horas: {perfil: 72, reels: 24, comentarios: 72, transcricao: 720, ads: 24, pagina: 168}
+
+periodo_padrao_dias: 7
+pausa: true
+top_sugeridos: 8
+alertas: {anuncio_dias: 30, crescimento_perfil_pct: 20}
+medicao: {dias_apos_publicar: 7, fontes: {instagram: windsor, anuncios: adson}}   # adson = conector de anúncios opcional
+producao: {video: "", lamina: "", carrossel: "", regras: []}
+
+# ---------------------------------------------------------------- marca e produção (opcional)
+marca:
+  nome: Doce Planilha (exemplo)
+  logo: brand/logo.svg                # caminho a partir da raiz do projeto; sem logo, os criativos saem sem
+  logo_negativo: brand/logo-neg.svg
+negocios: {doce-planilha: [doce planilha]}  # liga contas/páginas do gerenciador ao negócio pelo nome
+identidade_padrao: principal          # id em motor/recursos/identidades.json (motor-video)
+fontes_oficiais: []                   # links onde checar fatos de lei/regra do nicho (motor-noticias)
+
+# ---------------------------------------------------------------- campanha (motor-campanha)
+campanha:
+  conta: ""                           # act_... da conta de anúncios
+  pagina: ""                          # id da Página do Facebook
+  instagram: ""                       # id do Instagram
+  pixel: ""                           # id do pixel da Meta
+  landing: "https://meusite.exemplo.com/"
+  utm: "utm_source=meta&utm_medium=paid&utm_campaign={base}&utm_content={{ad.name}}&utm_term={{adset.name}}"
+  evento: INITIATED_CHECKOUT          # troque para PURCHASE quando a plataforma de checkout mandar a compra ao pixel
+  idade: [25, 60]
+  pais: {key: BR, name: Brasil}
+  orcamento_teste_por_conjunto: 30    # por dia, por conjunto, no teste (ABO)
+  taxa_checkout: {pct: 0.0899, fixa: 2.49}   # SUPOSIÇÃO: confira no plano da sua plataforma
+  cpa_alvo_fator: 0.8                 # CPA alvo = CPA de equilíbrio × 0,8
+  interesses: [Confeitaria, Bolos, Empreendedorismo]
+  formato: 4x5
+  botoes: {"1": LEARN_MORE, "2": SHOP_NOW}
+  regras:
+    - "Corte: anúncio com gasto ≥ 1 CPA de equilíbrio e nenhuma venda → pausar."
+    - "Vencedor: CPA ≤ alvo com 3+ vendas → duplicar para a campanha de escala (CBO)."
+    - "Nada de mexer antes de 72 h ou de 1 CPA de gasto."
+  produtos:                           # a ÚNICA fonte de preço dos criativos ({preco.produto-a})
+    precificacao: {nome: "Planilha de Precificação", preco: 37, checkout: "https://pay.exemplo.com/precificacao", beneficios: ["Custo de cada receita", "Preço com o lucro que você quer"]}
+  comum: ["Pagamento único · garantia de 7 dias"]
+  # site:                             # opcional: recursos.py sincronizar-site lê o pixel e os produtos do seu site
+  #   config: site/config.js
+  #   pixel_regex: 'pixelMeta:\s*"(\d+)"'
+  #   produtos: data/produtos.json

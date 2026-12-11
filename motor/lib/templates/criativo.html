@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8">
+<style>
+  :root { --tinta:#0B1F3A; --tinta2:#17335C; --credito:#10B981; --credito-esc:#047857; --debito:#E5484D; --selo:#F5B301;
+          --papel:#F2F5FA; --linha:#D6DFEC; --mudo:#51607A; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: {{ w }}px; height: {{ h }}px; overflow: hidden; }
+  body { font-family: Inter, "Inter Display", Arial, sans-serif; display: flex; flex-direction: column;
+         padding: {{ topo }}px 72px {{ base }}px; gap: 26px;
+         {% if pilar == "prova" %} background: var(--tinta); color: #fff;
+         {% elif pilar == "proposta" %} background: var(--credito-esc); color: #fff;
+         {% else %} background: var(--papel) repeating-linear-gradient(180deg, transparent 0 63px, rgba(23,51,92,.06) 63px 64px); color: var(--tinta);
+         {% endif %} }
+  .kicker { align-self: flex-start; font-weight: 800; font-size: 26px; letter-spacing: .06em; text-transform: uppercase; padding: 10px 22px;
+            border-radius: 99px; {% if pilar in ("prova", "proposta") %} background: rgba(255,255,255,.14); color: #fff; {% else %} background: var(--tinta); color: #fff; {% endif %} }
+  h1 { font-weight: 800; font-size: {{ fonte_titulo }}px; line-height: 1.04; letter-spacing: -0.025em; }
+  mark { background: linear-gradient(transparent 52%, var(--selo) 52%); color: inherit; padding: 0 6px; }
+  .corpo { font-size: {{ fonte_corpo }}px; font-weight: 500; line-height: 1.3;
+           color: {% if pilar in ("prova", "proposta") %}rgba(255,255,255,.86){% else %}var(--mudo){% endif %}; }
+  .palco { flex: 1; min-height: 0; position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 24px; }
+  .aparelho { position: relative; height: 100%; display: inline-block; }
+  .aparelho > img.base { height: 100%; width: auto; display: block; position: relative; z-index: 2; }
+  .aparelho > img.tela { position: absolute; object-fit: cover; object-position: top; z-index: 1; border-radius: 10px; }
+  .elem { max-height: 78%; max-width: 46%; object-fit: contain; }
+  /* sem PNG de aparelho no acervo: a tela real vai numa janela (a "janela da planilha" da Série Clareza) */
+  .janela { width: 100%; height: auto; max-height: 100%; align-self: center; aspect-ratio: {{ janela_ratio or "1.06" }};
+            display: flex; flex-direction: column; background: #fff;
+            border-radius: 20px; overflow: hidden; border: 1px solid var(--linha); transform: rotate(-1.2deg);
+            box-shadow: 0 34px 70px rgba(11,31,58,.30), 0 6px 16px rgba(11,31,58,.14); }
+  .janela .barra { flex: none; height: 46px; display: flex; align-items: center; gap: 9px; padding: 0 18px; background: #E3EBF8;
+                   font-weight: 700; font-size: 19px; color: var(--mudo); }
+  .janela .barra i { width: 13px; height: 13px; border-radius: 50%; background: var(--linha); }
+  .janela .barra span { margin-left: 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .janela img { flex: 1; min-height: 0; width: 100%; object-fit: {{ janela_ajuste or "cover" }}; object-position: {{ 'center' if janela_ajuste == 'contain' else 'top left' }}; background: #fff; }
+  /* aparelhos desenhados em CSS (sem PNG): o print real vai dentro da tela */
+  .cel { height: 100%; aspect-ratio: 0.49; position: relative; border-radius: 9% / 4.5%; background: #0d1424; padding: 2.6%;
+         box-shadow: 0 0 0 3px #2b3446, 0 34px 70px rgba(0,0,0,.35); transform: rotate(-3deg); align-self: center; }
+  .cel .ilha { position: absolute; top: 2.6%; left: 50%; width: 30%; height: 3.2%; transform: translateX(-50%); background: #0d1424;
+               border-radius: 99px; z-index: 3; }
+  .cel .tela, .note .tela { width: 100%; height: 100%; border-radius: 7.4% / 3.6%; overflow: hidden; background: #fff; }
+  .cel img, .note img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .cel.claro { background: #e9edf3; box-shadow: 0 0 0 3px #c3ccd9, 0 34px 70px rgba(0,0,0,.28); }
+  .cel.claro .ilha { background: #10182a; }
+  .cel.reto { transform: none; }
+  .cel.deitado { height: auto; width: 96%; aspect-ratio: 2.05; transform: rotate(-2deg); border-radius: 4.4% / 9%; padding: 1.3%; }
+  .cel.deitado .ilha { top: 50%; left: 1.3%; width: 1.6%; height: 30%; transform: translateY(-50%); }
+  .cel.deitado .tela { border-radius: 3.6% / 7.4%; }
+  .tab { height: 100%; aspect-ratio: 0.74; align-self: center; background: #0d1424; border-radius: 5.5% / 4%; padding: 3.2%;
+         box-shadow: 0 0 0 3px #2b3446, 0 34px 70px rgba(0,0,0,.33); transform: rotate(2deg); }
+  .tab .tela { width: 100%; height: 100%; border-radius: 2.6% / 1.9%; overflow: hidden; background: #fff; }
+  .tab img, .mon img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .mon { width: 90%; align-self: center; display: flex; flex-direction: column; align-items: center; }
+  .mon .moldura { width: 100%; aspect-ratio: 1.72; background: #0d1424; border-radius: 16px; padding: 1.4% 1.4% 3.4%;
+                  box-shadow: 0 0 0 3px #2b3446, 0 30px 60px rgba(0,0,0,.3); }
+  .mon .tela { width: 100%; height: 100%; border-radius: 6px; overflow: hidden; background: #fff; }
+  .mon .pescoco { width: 12%; height: 46px; background: linear-gradient(90deg, #9aa7bb, #cfd8e6, #9aa7bb); }
+  .mon .pe { width: 30%; height: 14px; background: linear-gradient(#cfd8e6, #9aa7bb); border-radius: 10px 10px 4px 4px;
+             box-shadow: 0 18px 30px rgba(0,0,0,.28); }
+  .note { width: 94%; align-self: center; display: flex; flex-direction: column; align-items: center; }
+  .note .moldura { width: 82%; aspect-ratio: 1.6; background: #0d1424; border-radius: 18px 18px 6px 6px; padding: 1.6% 1.6% 2.4%;
+                   box-shadow: 0 0 0 3px #2b3446; }
+  .note .tela { border-radius: 6px; }
+  .note .base { width: 100%; height: 26px; background: linear-gradient(#cfd8e6, #9aa7bb); border-radius: 0 0 30px 30px / 0 0 22px 22px;
+                box-shadow: 0 24px 50px rgba(0,0,0,.3); position: relative; }
+  .note .base::before { content: ""; position: absolute; top: 0; left: 42%; width: 16%; height: 8px; background: #8b97ab; border-radius: 0 0 8px 8px; }
+  .rodape { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .cta { font-weight: 800; font-size: {{ fonte_cta }}px; padding: 22px 38px; border-radius: 99px; background: var(--credito); color: var(--tinta); }
+  .preco { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-weight: 800; font-size: {{ fonte_cta }}px; background: var(--selo);
+           color: var(--tinta); padding: 18px 26px; border-radius: 14px; transform: rotate(-2deg); }
+  .selo { font-size: 20px; opacity: .78; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .selo img { height: 40px; }
+</style></head>
+<body>
+  {% if kicker %}<div class="kicker">{{ kicker }}</div>{% endif %}
+  <h1>{{ titulo|safe }}</h1>
+  {% if corpo %}<p class="corpo">{{ corpo|safe }}</p>{% endif %}
+  <div class="palco">
+    {% if aparelho_css and aparelho_css.startswith("celular") %}
+    <div class="cel{% for m in ("claro", "reto", "deitado") %}{% if m in aparelho_css %} {{ m }}{% endif %}{% endfor %}"><div class="ilha"></div><div class="tela">{% if tela %}<img src="{{ tela }}">{% endif %}</div></div>
+    {% elif aparelho_css == "tablet" %}
+    <div class="tab"><div class="tela">{% if tela %}<img src="{{ tela }}">{% endif %}</div></div>
+    {% elif aparelho_css == "monitor" %}
+    <div class="mon"><div class="moldura"><div class="tela">{% if tela %}<img src="{{ tela }}">{% endif %}</div></div><div class="pescoco"></div><div class="pe"></div></div>
+    {% elif aparelho_css == "notebook" %}
+    <div class="note"><div class="moldura"><div class="tela">{% if tela %}<img src="{{ tela }}">{% endif %}</div></div><div class="base"></div></div>
+    {% elif aparelho %}
+    <span class="aparelho">
+      {% if tela %}<img class="tela" src="{{ tela }}" style="left:{{ aparelho.tela.x*100 }}%;top:{{ aparelho.tela.y*100 }}%;width:{{ aparelho.tela.w*100 }}%;height:{{ aparelho.tela.h*100 }}%">{% endif %}
+      <img class="base" src="{{ aparelho.src }}">
+    </span>
+    {% elif tela %}
+    <div class="janela"><div class="barra"><i></i><i></i><i></i><span>{{ janela or "Planilha" }}</span></div><img src="{{ tela }}"></div>
+    {% endif %}
+    {% for e in elementos %}<img class="elem" src="{{ e }}">{% endfor %}
+  </div>
+  <div class="rodape">
+    <span class="cta">{{ cta }}</span>
+    {% if preco %}<span class="preco">{{ preco }}</span>{% endif %}
+  </div>
+  <div class="selo"><span>{{ selo }}</span>{% if logo %}<img src="{{ logo }}">{% endif %}</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "motor-viral-render",
+  "private": true,
+  "description": "Exporta os criativos (PNG) e os relatórios (PDF) do motor-viral a partir de HTML",
+  "dependencies": { "playwright": "^1.47.0" }
+}

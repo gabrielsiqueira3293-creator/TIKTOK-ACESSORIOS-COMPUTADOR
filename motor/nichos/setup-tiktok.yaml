@@ -1,0 +1,92 @@
+# Nicho: itens de setup (computador, home office e gamer) para afiliado do TikTok Shop Brasil.
+# Uso: python3 motor/lib/execucao.py nova --nicho setup-tiktok --tema "o que viralizou essa semana sobre setup"
+# ATENÇÃO: o motor foi feito para Instagram (Reels) e Biblioteca de Anúncios da Meta, via Manifold.
+# Para TikTok ele serve como banco de padrões, análise e roteiro; a coleta de TikTok ainda é manual
+# (salvar os links dos vídeos em motor/execucoes/<ID>/ e gravar a tela quando quiser a análise visual).
+
+nicho: setup-tiktok
+nome: Setup de computador (TikTok Shop afiliado)
+codigo: ST
+
+perfis_meus:
+  principal: PREENCHER_ARROBA_DO_TIKTOK
+  low_ticket: []
+
+busca:
+  pais: BR
+  palavras_chave: [setup gamer, setup home office, achadinhos setup, teclado mecânico, organização de cabos]
+  hashtags: [setup, setupgamer, desksetup, achadinhostiktokshop, tiktokshopbrasil]
+  perfis_semente: []            # preencher com 5–8 perfis de setup BR que você já acompanha
+  perfis_candidatos: []
+  anunciantes_semente: []
+  excluir_anunciantes: []
+  termos_relevancia: [setup, mesa, teclado, mouse, monitor, headset, fone, led, cabo, suporte, mousepad]
+
+publico:
+  quem: >-
+    18 a 30 anos, joga no PC ou trabalha/estuda em casa, quer um setup bonito gastando pouco;
+    compra por impulso no feed quando vê o item funcionando na mesa de alguém parecido com ele.
+  dores:
+    - mesa bagunçada com fio para todo lado
+    - setup feio / sem cara de setup de TikTok
+    - não sabe se o barato presta ou se vai se arrepender
+    - dor nas costas, pescoço e pulso de ficar horas no PC
+    - pouco dinheiro: quer o maior efeito visual por real gasto
+  nivel: conhece as marcas grandes de ouvir falar; não sabe diferenciar switch, painel, Hz e afins.
+
+tom:
+  descricao: >-
+    gente comum mostrando a própria mesa; direto, sem cara de propaganda; prova na tela (som, luz,
+    antes × depois) em vez de adjetivo; humor de quem passa o dia no PC.
+  exemplos:
+    - "Gastei R$ 90 e minha mesa parece outra."
+    - "Esse barulho vale R$ 200?"
+    - "Não compra suporte de monitor antes de ver isso."
+
+ofertas: []                     # preencher com os produtos do TikTok Shop quando liberar o afiliado
+                                # - {nome: "Barra de luz para monitor", tipo: afiliado, preco: <do anúncio>, url: "https://..."}
+
+nunca_dizer:
+  - 'chamar de "original" um produto que não é da marca original'
+  - '"melhor do mundo" ou "o mais vendido" sem fonte'
+  - 'promessa de saúde ("cura dor nas costas", "acaba com a tendinite")'
+  - preço ou desconto que não esteja na tela do TikTok Shop no dia da postagem
+  - falar mal de marca concorrente pelo nome
+selos: []
+politica_meta:
+  termos_risco: [garantido, cura, milagre, renda extra, original (em réplica)]
+  regras:
+    - Preço e cupom só como aparecem no produto no dia; colocar "preço do dia" na legenda.
+    - Produto mostrado no vídeo tem que ser o mesmo do link (TikTok Shop pune divergência).
+    - Nada de reaproveitar vídeo de outro criador ou do vendedor sem edição própria (conteúdo não original perde alcance).
+
+limites:
+  creditos_por_execucao: 40
+  creditos_por_mes: 150
+  perfis_max: 8
+  paginas_reels_por_perfil: 1
+  palavras_por_execucao: 3
+  paginas_por_palavra: 1
+  anunciantes_max: 3
+  transcricoes_max: 6
+  comentarios_max: 3
+  validade_cache_horas: {perfil: 72, reels: 24, comentarios: 72, transcricao: 720, ads: 24, pagina: 168}
+
+periodo_padrao_dias: 7
+pausa: true
+top_sugeridos: 8
+alertas: {anuncio_dias: 30, crescimento_perfil_pct: 20}
+medicao: {dias_apos_publicar: 7, fontes: {instagram: windsor, anuncios: adson}}
+producao:
+  video: gancho-video            # aberturas de 3 s; o corpo é gravado no celular
+  lamina: ""
+  carrossel: ""
+  regras:
+    - 9:16, 15–35 s, legenda palavra por palavra, som original do produto (clique, luz ligando) no gancho
+    - a última frase devolve para a primeira (loop)
+
+marca:
+  nome: PREENCHER
+fontes_oficiais:
+  - https://newsroom.tiktok.com/tiktok-shop-cresce-102-vezes-em-seu-primeiro-ano-no-brasil?lang=pt-BR
+  - https://seller-br.tiktok.com/

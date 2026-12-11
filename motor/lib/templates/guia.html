@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><title>Guia de modelagem · {{ m.tema }}</title><link rel="stylesheet" href="{{ css }}"></head>
+<body>
+<section class="capa">
+  <img class="logo" src="{{ logo }}" alt="">
+  <span class="kicker">Guia de modelagem · {{ cfg.nome or m.nicho }}</span>
+  <h1>A nossa versão de cada referência</h1>
+  <p class="meta">{{ m.tema }} · execução <span class="mono">{{ m.id }}</span> · {{ m.criado_em[:10] }}</p>
+  <p class="legenda">A mesma lógica da referência, com tema, números, texto e visual nossos. Nunca reaproveitar marca, logo,
+    rosto, imagem ou frase literal do concorrente. Números saem de fonte verificável (o seu produto, a lei, o dado medido), nunca digitados.</p>
+</section>
+
+{% for a in analises if a.modelagem %}
+{% set g = a.modelagem %}
+<article class="item">
+  <div class="topo-item"><h3>{{ loop.index }}. {{ g.ideia or a.titulo }}</h3><span class="kicker">{{ g.skill }}</span></div>
+  <div class="numeros">
+    <span>Código base: <b>{{ g.codigo_base or "—" }}</b></span>
+    <span>Perfil: <b>{{ g.perfil }}</b></span>
+    <span>Formato: <b>{{ g.formato or (a.visual or {}).formato }}</b></span>
+    <span>Pilar: <b>{{ g.pilar or "—" }}</b></span>
+  </div>
+  <p class="meta">Referência: {{ a.titulo }} · {{ (a.fonte or {}).autor }} · <a href="{{ (a.fonte or {}).link }}">{{ (a.fonte or {}).link }}</a></p>
+  <p><b>Lógica que estamos modelando:</b> {{ g.logica }}</p>
+
+  {% if g.roteiro %}
+  <h4>Roteiro adaptado</h4>
+  <table><tr><th style="width:7%">Cena</th><th style="width:12%">Tempo</th><th>Fala / texto</th><th style="width:34%">Tela</th></tr>
+    {% for c in g.roteiro %}<tr><td>{{ c.cena }}</td><td>{{ c.tempo }}</td><td>{{ c.fala }}</td><td>{{ c.tela }}</td></tr>{% endfor %}</table>
+  {% endif %}
+
+  <div class="grade">
+    <div class="cartao">
+      <h4>Pacote de teste · ganchos</h4>
+      <ul class="ganchos">{% for x in g.ganchos %}<li>{{ x }}</li>{% endfor %}</ul>
+    </div>
+    <div class="cartao">
+      <h4>Pacote de teste · CTAs</h4>
+      <ul class="ganchos">{% for x in g.ctas %}<li>{{ x }}</li>{% endfor %}</ul>
+      <p class="meta">Mesmo corpo em todas as versões; muda só o gancho e o CTA. Nome dos arquivos: {{ g.codigo_base or "CÓDIGO" }}-gancho-A … -cta-1.</p>
+    </div>
+  </div>
+
+  {% if g.elementos_acervo %}
+  <h4>Elementos gráficos (acervo)</h4>
+  <p>{% for e in g.elementos_acervo %}<span class="{{ 'ok' if (acervo.get(e) == 'ok') else 'falta' }}">{{ e }}</span>{{ " (falta no acervo)" if acervo.get(e) != "ok" else "" }}{{ ", " if not loop.last }}{% endfor %}</p>
+  {% endif %}
+
+  <h4>Por que não é cópia</h4>
+  <p>{{ g.diferencas }}</p>
+  {% if g.riscos %}{% for r in g.riscos %}<div class="alerta">{{ r }}</div>{% endfor %}{% endif %}
+</article>
+{% endfor %}
+</body>
+</html>

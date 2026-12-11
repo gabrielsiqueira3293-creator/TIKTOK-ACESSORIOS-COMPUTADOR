@@ -1,0 +1,27 @@
+{
+ "_modelo": {
+  "id": "<perfil-novo>",
+  "perfil": "@...",
+  "nicho": "<nicho>",
+  "status": "rascunho",
+  "cores": {
+   "fundo": "#...",
+   "texto": "#...",
+   "destaque": "#...",
+   "positivo": "#...",
+   "negativo": "#..."
+  },
+  "fontes": {
+   "titulo": "...",
+   "texto": "..."
+  },
+  "logo": {
+   "claro": "caminho",
+   "escuro": "caminho"
+  },
+  "tom": "...",
+  "selo": "...",
+  "voz": "voice_id da ElevenLabs escolhido pelo usuário",
+  "regras": "..."
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "interface-planilha": {
+  "id": "interface-planilha",
+  "status": "pronto",
+  "producao": "motion",
+  "descricao": "a planilha real por dentro: janela que permanece, câmera que enquadra uma ideia por plano, gancho em pergunta e resposta, legenda para quem assiste sem som",
+  "quando_usar": [
+   "prazo-ferramenta-resposta",
+   "checklist-beneficios",
+   "noticia-conta-consequencia",
+   "PROVA",
+   "PROPOSTA"
+  ],
+  "como_produzir": "skill skill de vídeo do projeto (producao.video) (3 paradas: roteiro, prévia sem voz, áudio e final)",
+  "identidades": [],
+  "duracao_s": [
+   15,
+   60
+  ],
+  "formato": "9:16 (+16:9 opcional)",
+  "voz": true,
+  "custo": "render ~10–15 min; voz e trilha gastam crédito da ElevenLabs"
+ },
+ "ranking-curiosidade": {
+  "id": "ranking-curiosidade",
+  "status": "pronto",
+  "producao": "motion",
+  "descricao": "Reels de curiosidade em ranking: fundo tinta com listras, caixa alta branca/amarela, número contando, barra 1/5, carimbo, legenda karaokê",
+  "quando_usar": [
+   "lista-numeros",
+   "ranking",
+   "comparativo",
+   "lista-checagem"
+  ],
+  "como_produzir": "seu projeto Remotion: composição V1-ranking (src/virais/V1Ranking.tsx + kit.tsx); dados do motor por scripts/dados.mjs",
+  "identidades": [],
+  "duracao_s": [
+   30,
+   60
+  ],
+  "formato": "9:16",
+  "voz": true,
+  "custo": "render + voz/trilha (ElevenLabs)"
+ },
+ "suspense-resolve": {
+  "id": "suspense-resolve",
+  "status": "pronto",
+  "producao": "motion",
+  "descricao": "suspense (trilha tensa, voz séria) que resolve em clareza e termina no produto",
+  "quando_usar": [
+   "alerta-checklist",
+   "noticia-conta-consequencia",
+   "alerta com paradoxo"
+  ],
+  "como_produzir": "seu projeto Remotion: composição V2-mei-simples (src/virais/V2MeiSimples.tsx + kit.tsx)",
+  "identidades": [],
+  "duracao_s": [
+   30,
+   60
+  ],
+  "formato": "9:16",
+  "voz": true,
+  "custo": "render + voz/trilha (ElevenLabs)"
+ },
+ "explicador-com-filmagem": {
+  "id": "explicador-com-filmagem",
+  "status": "pronto",
+  "producao": "misto (motion + trechos de vídeo de IA)",
+  "descricao": "explicador com números do motor intercalado com trechos filmados gerados por IA",
+  "quando_usar": [
+   "noticia-conta-consequencia",
+   "lista-numeros"
+  ],
+  "como_produzir": "seu projeto Remotion: composição V3-presumido (src/virais/V3Presumido.tsx; trechos em public/virais/v3/*.mp4)",
+  "identidades": [],
+  "duracao_s": [
+   30,
+   60
+  ],
+  "formato": "9:16",
+  "voz": true,
+  "custo": "render + voz/trilha + geração dos trechos de IA"
+ },
+ "explicador-fluxo": {
+  "id": "explicador-fluxo",
+  "status": "pronto",
+  "producao": "motion",
+  "descricao": "explica um mecanismo em etapas (ex.: split payment: pagamento → separação → caixa → fornecedor → estoque)",
+  "quando_usar": [
+   "conteudo-palavra-chave",
+   "explicacao-processo",
+   "mito-verdade"
+  ],
+  "como_produzir": "seu projeto Remotion: composição V4-split (src/virais/V4Split.tsx + kit.tsx)",
+  "identidades": [],
+  "duracao_s": [
+   30,
+   60
+  ],
+  "formato": "9:16",
+  "voz": true,
+  "custo": "render + voz/trilha (ElevenLabs)"
+ },
+ "lista-itens-etiquetas": {
+  "id": "lista-itens-etiquetas",
+  "status": "aguardando_referencia",
+  "producao": "motion",
+  "descricao": "lista em que a pessoa se procura: itens do dia a dia com etiqueta por grupo (zero / −60% / cheia) e a pegadinha no meio",
+  "quando_usar": [
+   "lista-checagem"
+  ],
+  "como_produzir": "a construir a partir dos vídeos de referência que o usuário enviar",
+  "identidades": []
+ },
+ "tabela-noticia": {
+  "id": "tabela-noticia",
+  "status": "aguardando_referencia",
+  "producao": "motion",
+  "descricao": "'saiu a tabela': números aparecendo item a item, o 'na prática' e o contraponto",
+  "quando_usar": [
+   "lista-numeros"
+  ],
+  "como_produzir": "a construir a partir dos vídeos de referência que o usuário enviar",
+  "identidades": []
+ },
+ "glossario-animado": {
+  "status": "pronto",
+  "producao": "motion",
+  "descricao": "glossário animado: lista de termos em que cada termo se demonstra na tela enquanto é explicado (cartão no terço de cima, termo grande + definição de 1 linha em split text, círculo à mão na palavra-chave), ~3,5 s por termo, capítulo com flash, soma com as etiquetas e CTA salvar + comentar",
+  "quando_usar": [
+   "lista-checagem",
+   "lista-numeros",
+   "ENSINA"
+  ],
+  "como_produzir": "Remotion com o acabamento.tsx da skill motion-interface (composição Termos-9x16 em src/termos/TermosDemo.tsx como molde); roteiro pelo molde de references/termos-motion.md §5 da motor-video",
+  "identidades": [],
+  "duracao_s": [
+   35,
+   60
+  ],
+  "formato": "9:16",
+  "voz": true,
+  "custo": "render + voz/trilha (ElevenLabs)",
+  "referencias": [
+   "Reels \"termos de motion\" (55 s, 12 termos), decupado em references/termos-motion.md"
+  ],
+  "id": "glossario-animado",
+  "atualizado_em": "2026-12-07"
+ }
+}

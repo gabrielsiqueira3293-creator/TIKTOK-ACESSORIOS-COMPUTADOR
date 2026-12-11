@@ -1,0 +1,6 @@
+# motor-viral: cache, pesquisas e arquivos de terceiros (só para estudo, não versionar)
+motor/cache/
+motor/execucoes/*/videos/
+motor/execucoes/*/imagens/
+motor/criativos/*/_html/
+motor/node_modules/

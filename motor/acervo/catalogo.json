@@ -1,0 +1,3697 @@
+{
+ "como_usar": "Cada PNG vai em motor/acervo/png/<nome>.png (fundo transparente, sem marca, luz suave de cima à esquerda, sem sombra embutida, tela em branco liso). Depois rode: python3 motor/lib/acervo.py verificar. 'tela' é a área da tela do aparelho em frações da imagem (x, y, largura, altura), para encaixar o print do produto; ajuste se o seu PNG for diferente.",
+ "itens": [
+  {
+   "nome": "celular-mao-frente",
+   "prioridade": 1,
+   "descricao": "mão segurando smartphone, tela em branco — use \"aparelho\": \"css:celular\" (desenhado no criativo, com o print dentro)",
+   "angulo": "frente, vertical",
+   "tamanho_min": "2000x3000",
+   "tags": [
+    "celular",
+    "mão",
+    "tela",
+    "app",
+    "calculadora",
+    "simulador"
+   ],
+   "tela": {
+    "x": 0.25,
+    "y": 0.1,
+    "w": 0.5,
+    "h": 0.62
+   },
+   "status": "faltando",
+   "css": "css:celular"
+  },
+  {
+   "nome": "notebook-aberto-34",
+   "prioridade": 2,
+   "descricao": "notebook aberto, tela em branco — use \"aparelho\": \"css:notebook\"",
+   "angulo": "3/4",
+   "tamanho_min": "3000x2000",
+   "tags": [
+    "computador",
+    "notebook",
+    "tela",
+    "planilha",
+    "excel"
+   ],
+   "tela": {
+    "x": 0.18,
+    "y": 0.06,
+    "w": 0.64,
+    "h": 0.55
+   },
+   "status": "faltando",
+   "css": "css:notebook"
+  },
+  {
+   "nome": "calculadora-mesa-34",
+   "prioridade": 3,
+   "descricao": "calculadora de mesa",
+   "angulo": "3/4",
+   "tamanho_min": "2000x2000",
+   "tags": [
+    "calculadora",
+    "conta",
+    "imposto",
+    "simulação"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "calculator",
+    "slug": "dd7474-calculator",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/dd7474-calculator/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   },
+   "tamanho": "400x400"
+  },
+  {
+   "nome": "nota-fiscal-papel",
+   "prioridade": 4,
+   "descricao": "cupom fiscal de papel com dobras, sem texto",
+   "angulo": "frente, levemente inclinado",
+   "tamanho_min": "1200x2400",
+   "tags": [
+    "compra",
+    "cupom",
+    "documento",
+    "guia",
+    "imposto",
+    "nota fiscal",
+    "papel",
+    "preço"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "file-text",
+    "slug": "65d841-file-text",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/65d841-file-text/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   },
+   "tamanho": "400x400"
+  },
+  {
+   "nome": "maquininha-cartao",
+   "prioridade": 5,
+   "descricao": "maquininha de cartão, tela em branco",
+   "angulo": "3/4",
+   "tamanho_min": "2000x2000",
+   "tags": [
+    "caixa",
+    "cartão",
+    "maquininha",
+    "pagamento",
+    "split payment",
+    "venda"
+   ],
+   "tela": {
+    "x": 0.3,
+    "y": 0.12,
+    "w": 0.4,
+    "h": 0.22
+   },
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Credit card",
+    "arquivo": "assets/Credit card/3D/credit_card_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   },
+   "tamanho": "256x256"
+  },
+  {
+   "nome": "carrinho-mercado",
+   "prioridade": 6,
+   "descricao": "carrinho de supermercado com itens genéricos sem marca",
+   "angulo": "3/4",
+   "tamanho_min": "3000x2500",
+   "tags": [
+    "carrinho de mercado",
+    "cesta",
+    "cesta básica",
+    "comida",
+    "compras",
+    "consumidor",
+    "mercado",
+    "preço"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Shopping cart",
+    "arquivo": "assets/Shopping cart/3D/shopping_cart_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   },
+   "tamanho": "256x256"
+  },
+  {
+   "nome": "calendario-mesa",
+   "prioridade": 7,
+   "descricao": "calendário de mesa, folha em branco",
+   "angulo": "3/4",
+   "tamanho_min": "2000x2000",
+   "tags": [
+    "1º de janeiro",
+    "2027",
+    "calendário",
+    "data",
+    "prazo"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "calendar",
+    "slug": "f32794-calendar",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f32794-calendar/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   },
+   "tamanho": "400x400"
+  },
+  {
+   "nome": "relogio-parede",
+   "prioridade": 8,
+   "descricao": "relógio de ponteiro",
+   "angulo": "frente",
+   "tamanho_min": "1500x1500",
+   "tags": [
+    "prazo",
+    "relógio",
+    "tempo",
+    "urgência"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "clock",
+    "slug": "8ef1fa-clock",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/8ef1fa-clock/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   },
+   "tamanho": "400x400"
+  },
+  {
+   "nome": "guia-imposto-papel",
+   "prioridade": 9,
+   "descricao": "guia ou boleto de imposto genérico, sem dados",
+   "angulo": "frente",
+   "tamanho_min": "1500x2000",
+   "tags": [
+    "DAS",
+    "anotação",
+    "boleto",
+    "caderno",
+    "estudo",
+    "guia",
+    "imposto",
+    "pagamento"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "notebook",
+    "slug": "628100-notebook",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/628100-notebook/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   },
+   "tamanho": "400x400"
+  },
+  {
+   "nome": "celular-mesa-topo",
+   "prioridade": 10,
+   "descricao": "celular deitado na mesa, tela em branco",
+   "angulo": "de cima",
+   "tamanho_min": "2500x2500",
+   "tags": [
+    "app",
+    "celular",
+    "instagram",
+    "mesa",
+    "tela",
+    "whatsapp"
+   ],
+   "tela": {
+    "x": 0.3,
+    "y": 0.12,
+    "w": 0.4,
+    "h": 0.76
+   },
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Mobile phone",
+    "arquivo": "assets/Mobile phone/3D/mobile_phone_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   },
+   "tamanho": "256x256"
+  },
+  {
+   "nome": "mao-apontando",
+   "prioridade": 11,
+   "descricao": "mão apontando (para o CTA)",
+   "angulo": "lateral",
+   "tamanho_min": "1500x1500",
+   "tags": [
+    "apontar",
+    "clique",
+    "cta",
+    "mão",
+    "mão apontando",
+    "olha"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Backhand index pointing right",
+    "arquivo": "assets/Backhand index pointing right/Default/3D/backhand_index_pointing_right_3d_default.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   },
+   "tamanho": "256x256"
+  },
+  {
+   "nome": "pasta-documentos",
+   "prioridade": 12,
+   "descricao": "pasta com papéis",
+   "angulo": "3/4",
+   "tamanho_min": "2000x2000",
+   "tags": [
+    "arquivo",
+    "contador",
+    "documentos",
+    "empresa",
+    "papelada",
+    "pasta"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "folder",
+    "slug": "176980-folder",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/176980-folder/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   },
+   "tamanho": "400x400"
+  },
+  {
+   "nome": "3d-credit-card",
+   "prioridade": 60,
+   "descricao": "cartão de crédito 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "cartão",
+    "maquininha",
+    "pagamento",
+    "split payment"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "credit-card",
+    "slug": "11463e-credit-card",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/11463e-credit-card/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-mobile",
+   "prioridade": 60,
+   "descricao": "celular 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "app",
+    "celular",
+    "instagram",
+    "whatsapp"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "mobile",
+    "slug": "1fded0-mobile",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1fded0-mobile/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-computer",
+   "prioridade": 60,
+   "descricao": "computador 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "computador",
+    "notebook",
+    "planilha",
+    "sistema"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "computer",
+    "slug": "5f20be-computer",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/5f20be-computer/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-money",
+   "prioridade": 60,
+   "descricao": "dinheiro 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "caixa",
+    "dinheiro",
+    "lucro",
+    "preço"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "money",
+    "slug": "634add-money",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/634add-money/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-money-bag",
+   "prioridade": 60,
+   "descricao": "saco de dinheiro 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "caixa",
+    "dinheiro",
+    "lucro"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "money-bag",
+    "slug": "36f0c6-money-bag",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/36f0c6-money-bag/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-dollar",
+   "prioridade": 60,
+   "descricao": "cifrão 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "custo",
+    "dinheiro",
+    "preço"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "dollar",
+    "slug": "421bcd-dollar",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/421bcd-dollar/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-3d-coin",
+   "prioridade": 60,
+   "descricao": "moeda 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "crédito",
+    "dinheiro",
+    "moeda",
+    "preço"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "3d-coin",
+    "slug": "b801dc-3d-coin",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b801dc-3d-coin/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-wallet",
+   "prioridade": 60,
+   "descricao": "carteira 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "caixa",
+    "carteira",
+    "dinheiro",
+    "pagamento"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "wallet",
+    "slug": "7d956f-wallet",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/7d956f-wallet/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-chart",
+   "prioridade": 60,
+   "descricao": "gráfico 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "antes e depois",
+    "gráfico",
+    "números",
+    "resultado"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "chart",
+    "slug": "4a4275-chart",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4a4275-chart/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-tick",
+   "prioridade": 60,
+   "descricao": "check 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "certo",
+    "check",
+    "ok",
+    "verdade",
+    "verde"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "tick",
+    "slug": "1b714e-tick",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/1b714e-tick/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-shield",
+   "prioridade": 60,
+   "descricao": "escudo 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "garantia",
+    "proteção",
+    "segurança"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "shield",
+    "slug": "b91186-shield",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b91186-shield/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-lock",
+   "prioridade": 60,
+   "descricao": "cadeado 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "dados",
+    "privacidade",
+    "segurança"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "lock",
+    "slug": "457612-lock",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/457612-lock/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-bell",
+   "prioridade": 60,
+   "descricao": "sino 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "alerta",
+    "aviso",
+    "notificação",
+    "novidade"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "bell",
+    "slug": "ef4a90-bell",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ef4a90-bell/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-megaphone",
+   "prioridade": 60,
+   "descricao": "megafone 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "anúncio",
+    "notícia",
+    "novidade",
+    "saiu"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "megaphone",
+    "slug": "313578-megaphone",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/313578-megaphone/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-zoom",
+   "prioridade": 60,
+   "descricao": "lupa 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "análise",
+    "conferir",
+    "detalhe",
+    "lupa"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "zoom",
+    "slug": "b4a0af-zoom",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/b4a0af-zoom/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-target",
+   "prioridade": 60,
+   "descricao": "alvo 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "alvo",
+    "meta",
+    "objetivo"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "target",
+    "slug": "49b6f4-target",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/49b6f4-target/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-rocket",
+   "prioridade": 60,
+   "descricao": "foguete 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "crescimento",
+    "escala",
+    "rápido"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "rocket",
+    "slug": "744cc0-rocket",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/744cc0-rocket/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-gift-box",
+   "prioridade": 60,
+   "descricao": "presente 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "bônus",
+    "grátis",
+    "presente"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "gift-box",
+    "slug": "269bcd-gift-box",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/269bcd-gift-box/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-bag",
+   "prioridade": 60,
+   "descricao": "sacola 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "carrinho",
+    "compras",
+    "consumo",
+    "mercado"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "bag",
+    "slug": "f71a3e-bag",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/f71a3e-bag/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-bulb",
+   "prioridade": 60,
+   "descricao": "lâmpada 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "clareza",
+    "dica",
+    "ideia"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "bulb",
+    "slug": "ddbd61-bulb",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ddbd61-bulb/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-pencil",
+   "prioridade": 60,
+   "descricao": "lápis 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "editar",
+    "planilha",
+    "preencher"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "pencil",
+    "slug": "66b0f8-pencil",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/66b0f8-pencil/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-tools",
+   "prioridade": 60,
+   "descricao": "ferramentas 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "ferramenta",
+    "planilha",
+    "solução"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "tools",
+    "slug": "ff5be0-tools",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/ff5be0-tools/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-trophy",
+   "prioridade": 60,
+   "descricao": "troféu 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "ranking",
+    "resultado",
+    "vencedor"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "trophy",
+    "slug": "49654f-trophy",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/49654f-trophy/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-fire",
+   "prioridade": 60,
+   "descricao": "fogo 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "em alta",
+    "quente",
+    "viral"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "fire",
+    "slug": "6bfe8c-fire",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/6bfe8c-fire/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-thumb-up",
+   "prioridade": 60,
+   "descricao": "joinha 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "aprovado",
+    "ok",
+    "positivo"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "thumb-up",
+    "slug": "4e7918-thumb-up",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/4e7918-thumb-up/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-thumb-down",
+   "prioridade": 60,
+   "descricao": "negativo 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "erro",
+    "mito",
+    "não"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "thumb-down",
+    "slug": "d891e3-thumb-down",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/d891e3-thumb-down/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "3d-chat-bubble",
+   "prioridade": 60,
+   "descricao": "balão de conversa 3D",
+   "angulo": "dynamic",
+   "estilo": "ícone 3D",
+   "tags": [
+    "comentário",
+    "direct",
+    "dúvida",
+    "mensagem"
+   ],
+   "tamanho": "400x400",
+   "status": "faltando",
+   "fonte": {
+    "site": "3dicons.co",
+    "nome": "chat-bubble",
+    "slug": "eec43d-chat-bubble",
+    "angulo": "dynamic",
+    "tema": "color",
+    "url": "https://bvconuycpdvgzbvbkijl.supabase.co/storage/v1/object/public/sizes/eec43d-chat-bubble/dynamic/400/color.webp",
+    "licenca": "CC0 (uso comercial, sem crédito)",
+    "baixado_em": "2026-11-26 01:41"
+   }
+  },
+  {
+   "nome": "fe-receipt",
+   "prioridade": 70,
+   "descricao": "Receipt (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "nota fiscal",
+    "cupom",
+    "recibo",
+    "compra"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Receipt",
+    "arquivo": "assets/Receipt/3D/receipt_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-label",
+   "prioridade": 70,
+   "descricao": "Label (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "etiqueta",
+    "preço",
+    "oferta"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Label",
+    "arquivo": "assets/Label/3D/label_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-coin",
+   "prioridade": 70,
+   "descricao": "Coin (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "moeda",
+    "dinheiro",
+    "crédito"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Coin",
+    "arquivo": "assets/Coin/3D/coin_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-dollar-banknote",
+   "prioridade": 70,
+   "descricao": "Dollar banknote (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "dinheiro",
+    "nota",
+    "pagamento"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Dollar banknote",
+    "arquivo": "assets/Dollar banknote/3D/dollar_banknote_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-money-with-wings",
+   "prioridade": 70,
+   "descricao": "Money with wings (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "dinheiro saindo",
+    "imposto",
+    "custo",
+    "gasto"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Money with wings",
+    "arquivo": "assets/Money with wings/3D/money_with_wings_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-money-bag",
+   "prioridade": 70,
+   "descricao": "Money bag (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "dinheiro",
+    "lucro",
+    "caixa"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Money bag",
+    "arquivo": "assets/Money bag/3D/money_bag_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-bank",
+   "prioridade": 70,
+   "descricao": "Bank (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "banco",
+    "financeiro",
+    "governo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Bank",
+    "arquivo": "assets/Bank/3D/bank_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-chart-increasing",
+   "prioridade": 70,
+   "descricao": "Chart increasing (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "gráfico subindo",
+    "aumento",
+    "mais imposto"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Chart increasing",
+    "arquivo": "assets/Chart increasing/3D/chart_increasing_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-chart-decreasing",
+   "prioridade": 70,
+   "descricao": "Chart decreasing (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "gráfico caindo",
+    "queda",
+    "redução"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Chart decreasing",
+    "arquivo": "assets/Chart decreasing/3D/chart_decreasing_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-bar-chart",
+   "prioridade": 70,
+   "descricao": "Bar chart (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "gráfico",
+    "comparação",
+    "antes e depois"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Bar chart",
+    "arquivo": "assets/Bar chart/3D/bar_chart_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-abacus",
+   "prioridade": 70,
+   "descricao": "Abacus (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "conta",
+    "cálculo",
+    "simulação"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Abacus",
+    "arquivo": "assets/Abacus/3D/abacus_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-clipboard",
+   "prioridade": 70,
+   "descricao": "Clipboard (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "checklist",
+    "lista",
+    "prancheta"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Clipboard",
+    "arquivo": "assets/Clipboard/3D/clipboard_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-memo",
+   "prioridade": 70,
+   "descricao": "Memo (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "anotação",
+    "documento",
+    "preencher"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Memo",
+    "arquivo": "assets/Memo/3D/memo_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-card-index-dividers",
+   "prioridade": 70,
+   "descricao": "Card index dividers (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "arquivo",
+    "organização",
+    "contador"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Card index dividers",
+    "arquivo": "assets/Card index dividers/3D/card_index_dividers_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-pushpin",
+   "prioridade": 70,
+   "descricao": "Pushpin (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "fixado",
+    "destaque",
+    "importante"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Pushpin",
+    "arquivo": "assets/Pushpin/3D/pushpin_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:45"
+   }
+  },
+  {
+   "nome": "fe-warning",
+   "prioridade": 70,
+   "descricao": "Warning (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "atenção",
+    "alerta",
+    "cuidado"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Warning",
+    "arquivo": "assets/Warning/3D/warning_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-check-mark-button",
+   "prioridade": 70,
+   "descricao": "Check mark button (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "check",
+    "verdade",
+    "certo",
+    "ok"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Check mark button",
+    "arquivo": "assets/Check mark button/3D/check_mark_button_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-cross-mark",
+   "prioridade": 70,
+   "descricao": "Cross mark (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "mito",
+    "errado",
+    "não"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Cross mark",
+    "arquivo": "assets/Cross mark/3D/cross_mark_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-spiral-calendar",
+   "prioridade": 70,
+   "descricao": "Spiral calendar (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "calendário",
+    "prazo",
+    "data"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Spiral calendar",
+    "arquivo": "assets/Spiral calendar/3D/spiral_calendar_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-alarm-clock",
+   "prioridade": 70,
+   "descricao": "Alarm clock (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "despertador",
+    "prazo",
+    "urgência"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Alarm clock",
+    "arquivo": "assets/Alarm clock/3D/alarm_clock_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-hourglass-not-done",
+   "prioridade": 70,
+   "descricao": "Hourglass not done (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "ampulheta",
+    "tempo",
+    "prazo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Hourglass not done",
+    "arquivo": "assets/Hourglass not done/3D/hourglass_not_done_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-megaphone",
+   "prioridade": 70,
+   "descricao": "Megaphone (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "notícia",
+    "saiu",
+    "anúncio"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Megaphone",
+    "arquivo": "assets/Megaphone/3D/megaphone_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-light-bulb",
+   "prioridade": 70,
+   "descricao": "Light bulb (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "ideia",
+    "dica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Light bulb",
+    "arquivo": "assets/Light bulb/3D/light_bulb_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-magnifying-glass-tilted-left",
+   "prioridade": 70,
+   "descricao": "Magnifying glass tilted left (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "lupa",
+    "análise",
+    "conferir"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Magnifying glass tilted left",
+    "arquivo": "assets/Magnifying glass tilted left/3D/magnifying_glass_tilted_left_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-bell",
+   "prioridade": 70,
+   "descricao": "Bell (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "alerta",
+    "notificação"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Bell",
+    "arquivo": "assets/Bell/3D/bell_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-handshake",
+   "prioridade": 70,
+   "descricao": "Handshake (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "acordo",
+    "parceria",
+    "contador e cliente"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Handshake",
+    "arquivo": "assets/Handshake/3D/handshake_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-thumbs-up",
+   "prioridade": 70,
+   "descricao": "Thumbs up (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "aprovado",
+    "joinha",
+    "positivo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Thumbs up",
+    "arquivo": "assets/Thumbs up/Default/3D/thumbs_up_3d_default.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-index-pointing-up",
+   "prioridade": 70,
+   "descricao": "Index pointing up (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "atenção",
+    "dica",
+    "importante"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Index pointing up",
+    "arquivo": "assets/Index pointing up/Default/3D/index_pointing_up_3d_default.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-writing-hand",
+   "prioridade": 70,
+   "descricao": "Writing hand (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "escrever",
+    "preencher",
+    "assinar"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Writing hand",
+    "arquivo": "assets/Writing hand/Default/3D/writing_hand_3d_default.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-party-popper",
+   "prioridade": 70,
+   "descricao": "Party popper (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "comemoração",
+    "resultado"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Party popper",
+    "arquivo": "assets/Party popper/3D/party_popper_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-fire",
+   "prioridade": 70,
+   "descricao": "Fire (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "viral",
+    "em alta"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Fire",
+    "arquivo": "assets/Fire/3D/fire_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-rocket",
+   "prioridade": 70,
+   "descricao": "Rocket (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "crescimento",
+    "escala"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Rocket",
+    "arquivo": "assets/Rocket/3D/rocket_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-gem-stone",
+   "prioridade": 70,
+   "descricao": "Gem stone (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "valor",
+    "premium"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Gem stone",
+    "arquivo": "assets/Gem stone/3D/gem_stone_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-laptop",
+   "prioridade": 70,
+   "descricao": "Laptop (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "notebook",
+    "computador",
+    "planilha"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Laptop",
+    "arquivo": "assets/Laptop/3D/laptop_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-briefcase",
+   "prioridade": 70,
+   "descricao": "Briefcase (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "empresa",
+    "negócio",
+    "escritório"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Briefcase",
+    "arquivo": "assets/Briefcase/3D/briefcase_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-office-building",
+   "prioridade": 70,
+   "descricao": "Office building (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "empresa",
+    "escritório",
+    "lucro real"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Office building",
+    "arquivo": "assets/Office building/3D/office_building_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-department-store",
+   "prioridade": 70,
+   "descricao": "Department store (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "loja",
+    "varejo",
+    "comércio"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Department store",
+    "arquivo": "assets/Department store/3D/department_store_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-convenience-store",
+   "prioridade": 70,
+   "descricao": "Convenience store (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "mercadinho",
+    "loja",
+    "comércio"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Convenience store",
+    "arquivo": "assets/Convenience store/3D/convenience_store_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-shopping-bags",
+   "prioridade": 70,
+   "descricao": "Shopping bags (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "compras",
+    "varejo",
+    "consumidor"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Shopping bags",
+    "arquivo": "assets/Shopping bags/3D/shopping_bags_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-package",
+   "prioridade": 70,
+   "descricao": "Package (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "e-commerce",
+    "entrega",
+    "mercadoria"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Package",
+    "arquivo": "assets/Package/3D/package_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-barber-pole",
+   "prioridade": 70,
+   "descricao": "Barber pole (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "salão",
+    "barbearia",
+    "serviço"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Barber pole",
+    "arquivo": "assets/Barber pole/3D/barber_pole_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-scissors",
+   "prioridade": 70,
+   "descricao": "Scissors (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "salão",
+    "corte",
+    "cabeleireiro"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Scissors",
+    "arquivo": "assets/Scissors/3D/scissors_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-person-lifting-weights",
+   "prioridade": 70,
+   "descricao": "Person lifting weights (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "academia",
+    "personal",
+    "serviço"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Person lifting weights",
+    "arquivo": "assets/Person lifting weights/Default/3D/person_lifting_weights_3d_default.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-wrench",
+   "prioridade": 70,
+   "descricao": "Wrench (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "oficina",
+    "mecânico",
+    "serviço"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Wrench",
+    "arquivo": "assets/Wrench/3D/wrench_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-hammer-and-wrench",
+   "prioridade": 70,
+   "descricao": "Hammer and wrench (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "manutenção",
+    "ferramenta",
+    "serviço"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Hammer and wrench",
+    "arquivo": "assets/Hammer and wrench/3D/hammer_and_wrench_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-automobile",
+   "prioridade": 70,
+   "descricao": "Automobile (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "carro",
+    "oficina",
+    "imposto seletivo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Automobile",
+    "arquivo": "assets/Automobile/3D/automobile_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-hospital",
+   "prioridade": 70,
+   "descricao": "Hospital (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "clínica",
+    "saúde",
+    "médico"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Hospital",
+    "arquivo": "assets/Hospital/3D/hospital_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-stethoscope",
+   "prioridade": 70,
+   "descricao": "Stethoscope (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "médico",
+    "saúde",
+    "clínica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Stethoscope",
+    "arquivo": "assets/Stethoscope/3D/stethoscope_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-pill",
+   "prioridade": 70,
+   "descricao": "Pill (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "farmácia",
+    "remédio",
+    "saúde"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Pill",
+    "arquivo": "assets/Pill/3D/pill_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-dog-face",
+   "prioridade": 70,
+   "descricao": "Dog face (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "pet shop",
+    "cachorro"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Dog face",
+    "arquivo": "assets/Dog face/3D/dog_face_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-paw-prints",
+   "prioridade": 70,
+   "descricao": "Paw prints (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "pet shop",
+    "veterinário"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Paw prints",
+    "arquivo": "assets/Paw prints/3D/paw_prints_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-fork-and-knife-with-plate",
+   "prioridade": 70,
+   "descricao": "Fork and knife with plate (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "restaurante",
+    "bar",
+    "alimentação"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Fork and knife with plate",
+    "arquivo": "assets/Fork and knife with plate/3D/fork_and_knife_with_plate_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-building-construction",
+   "prioridade": 70,
+   "descricao": "Building construction (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "construção civil",
+    "obra"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Building construction",
+    "arquivo": "assets/Building construction/3D/building_construction_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-tractor",
+   "prioridade": 70,
+   "descricao": "Tractor (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "agro",
+    "produtor rural"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Tractor",
+    "arquivo": "assets/Tractor/3D/tractor_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-delivery-truck",
+   "prioridade": 70,
+   "descricao": "Delivery truck (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "transporte",
+    "frete",
+    "logística"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Delivery truck",
+    "arquivo": "assets/Delivery truck/3D/delivery_truck_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-house",
+   "prioridade": 70,
+   "descricao": "House (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "aluguel",
+    "imóvel",
+    "casa"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "House",
+    "arquivo": "assets/House/3D/house_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-school",
+   "prioridade": 70,
+   "descricao": "School (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "escola",
+    "educação"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "School",
+    "arquivo": "assets/School/3D/school_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-graduation-cap",
+   "prioridade": 70,
+   "descricao": "Graduation cap (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "curso",
+    "educação",
+    "estudo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Graduation cap",
+    "arquivo": "assets/Graduation cap/3D/graduation_cap_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-cooked-rice",
+   "prioridade": 70,
+   "descricao": "Cooked rice (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "arroz",
+    "cesta básica",
+    "imposto zero"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Cooked rice",
+    "arquivo": "assets/Cooked rice/3D/cooked_rice_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-beans",
+   "prioridade": 70,
+   "descricao": "Beans (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "feijão",
+    "cesta básica",
+    "imposto zero"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Beans",
+    "arquivo": "assets/Beans/3D/beans_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-glass-of-milk",
+   "prioridade": 70,
+   "descricao": "Glass of milk (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "leite",
+    "cesta básica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Glass of milk",
+    "arquivo": "assets/Glass of milk/3D/glass_of_milk_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-cut-of-meat",
+   "prioridade": 70,
+   "descricao": "Cut of meat (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "carne",
+    "cesta básica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Cut of meat",
+    "arquivo": "assets/Cut of meat/3D/cut_of_meat_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-hot-beverage",
+   "prioridade": 70,
+   "descricao": "Hot beverage (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "café",
+    "cesta básica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Hot beverage",
+    "arquivo": "assets/Hot beverage/3D/hot_beverage_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-bread",
+   "prioridade": 70,
+   "descricao": "Bread (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "pão",
+    "cesta básica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Bread",
+    "arquivo": "assets/Bread/3D/bread_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-cheese-wedge",
+   "prioridade": 70,
+   "descricao": "Cheese wedge (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "queijo",
+    "cesta básica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Cheese wedge",
+    "arquivo": "assets/Cheese wedge/3D/cheese_wedge_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-egg",
+   "prioridade": 70,
+   "descricao": "Egg (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "ovo",
+    "cesta básica"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Egg",
+    "arquivo": "assets/Egg/3D/egg_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-fish",
+   "prioridade": 70,
+   "descricao": "Fish (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "peixe",
+    "salmão",
+    "atum"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Fish",
+    "arquivo": "assets/Fish/3D/fish_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-shrimp",
+   "prioridade": 70,
+   "descricao": "Shrimp (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "camarão",
+    "redução de 60%"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Shrimp",
+    "arquivo": "assets/Shrimp/3D/shrimp_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-honey-pot",
+   "prioridade": 70,
+   "descricao": "Honey pot (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "mel",
+    "redução de 60%"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Honey pot",
+    "arquivo": "assets/Honey pot/3D/honey_pot_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-hot-dog",
+   "prioridade": 70,
+   "descricao": "Hot dog (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "salsicha",
+    "alíquota cheia"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Hot dog",
+    "arquivo": "assets/Hot dog/3D/hot_dog_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-bacon",
+   "prioridade": 70,
+   "descricao": "Bacon (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "presunto",
+    "bacon",
+    "alíquota cheia"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Bacon",
+    "arquivo": "assets/Bacon/3D/bacon_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-cookie",
+   "prioridade": 70,
+   "descricao": "Cookie (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "biscoito",
+    "alíquota cheia"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Cookie",
+    "arquivo": "assets/Cookie/3D/cookie_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-chocolate-bar",
+   "prioridade": 70,
+   "descricao": "Chocolate bar (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "chocolate",
+    "alíquota cheia"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Chocolate bar",
+    "arquivo": "assets/Chocolate bar/3D/chocolate_bar_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-ice-cream",
+   "prioridade": 70,
+   "descricao": "Ice cream (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "sorvete",
+    "alíquota cheia"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Ice cream",
+    "arquivo": "assets/Ice cream/3D/ice_cream_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-lobster",
+   "prioridade": 70,
+   "descricao": "Lobster (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "lagosta",
+    "alíquota cheia"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Lobster",
+    "arquivo": "assets/Lobster/3D/lobster_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-beer-mug",
+   "prioridade": 70,
+   "descricao": "Beer mug (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "cerveja",
+    "imposto seletivo",
+    "bar"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Beer mug",
+    "arquivo": "assets/Beer mug/3D/beer_mug_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-cup-with-straw",
+   "prioridade": 70,
+   "descricao": "Cup with straw (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "refrigerante",
+    "imposto seletivo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Cup with straw",
+    "arquivo": "assets/Cup with straw/3D/cup_with_straw_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-wine-glass",
+   "prioridade": 70,
+   "descricao": "Wine glass (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "vinho",
+    "imposto seletivo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Wine glass",
+    "arquivo": "assets/Wine glass/3D/wine_glass_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-tumbler-glass",
+   "prioridade": 70,
+   "descricao": "Tumbler glass (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "destilado",
+    "whisky",
+    "imposto seletivo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Tumbler glass",
+    "arquivo": "assets/Tumbler glass/3D/tumbler_glass_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "fe-slot-machine",
+   "prioridade": 70,
+   "descricao": "Slot machine (emoji 3D)",
+   "estilo": "emoji 3D",
+   "tags": [
+    "apostas",
+    "bets",
+    "imposto seletivo"
+   ],
+   "tamanho": "256x256",
+   "status": "faltando",
+   "fonte": {
+    "site": "github.com/microsoft/fluentui-emoji",
+    "nome": "Slot machine",
+    "arquivo": "assets/Slot machine/3D/slot_machine_3d.png",
+    "licenca": "MIT (Microsoft) — uso comercial liberado",
+    "baixado_em": "2026-11-26 01:46"
+   }
+  },
+  {
+   "nome": "ud-money-received",
+   "prioridade": 75,
+   "descricao": "ilustração money received (unDraw)",
+   "tags": [
+    "money",
+    "ilustração",
+    "money",
+    "received"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "money-received_eg1c",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-money-received.svg"
+  },
+  {
+   "nome": "ud-saving-money",
+   "prioridade": 75,
+   "descricao": "ilustração saving money (unDraw)",
+   "tags": [
+    "money",
+    "ilustração",
+    "saving",
+    "money"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "saving-money_wzaa",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-saving-money.svg"
+  },
+  {
+   "nome": "ud-transfer-money",
+   "prioridade": 75,
+   "descricao": "ilustração transfer money (unDraw)",
+   "tags": [
+    "money",
+    "ilustração",
+    "transfer",
+    "money"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "transfer-money_5wd8",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-transfer-money.svg"
+  },
+  {
+   "nome": "ud-finance",
+   "prioridade": 75,
+   "descricao": "ilustração finance (unDraw)",
+   "tags": [
+    "accounting",
+    "ilustração",
+    "finance"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "finance_m6vw",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-finance.svg"
+  },
+  {
+   "nome": "ud-finance-guy-avatar",
+   "prioridade": 75,
+   "descricao": "ilustração finance guy avatar (unDraw)",
+   "tags": [
+    "finance",
+    "ilustração",
+    "finance",
+    "guy",
+    "avatar"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "finance-guy-avatar_vhop",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-finance-guy-avatar.svg"
+  },
+  {
+   "nome": "ud-personal-finance",
+   "prioridade": 75,
+   "descricao": "ilustração personal finance (unDraw)",
+   "tags": [
+    "finance",
+    "ilustração",
+    "personal",
+    "finance"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "personal-finance_xpqg",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-personal-finance.svg"
+  },
+  {
+   "nome": "ud-order-a-ride",
+   "prioridade": 75,
+   "descricao": "ilustração order a ride (unDraw)",
+   "tags": [
+    "tax",
+    "ilustração",
+    "order",
+    "a",
+    "ride"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "order-a-ride_cceg",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-order-a-ride.svg"
+  },
+  {
+   "nome": "ud-digital-invoice",
+   "prioridade": 75,
+   "descricao": "ilustração digital invoice (unDraw)",
+   "tags": [
+    "tax",
+    "ilustração",
+    "digital",
+    "invoice"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "digital-invoice_lvub",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-digital-invoice.svg"
+  },
+  {
+   "nome": "ud-receipt",
+   "prioridade": 75,
+   "descricao": "ilustração receipt (unDraw)",
+   "tags": [
+    "tax",
+    "ilustração",
+    "receipt"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "receipt_oemh",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-receipt.svg"
+  },
+  {
+   "nome": "ud-calculator",
+   "prioridade": 75,
+   "descricao": "ilustração calculator (unDraw)",
+   "tags": [
+    "calculator",
+    "ilustração",
+    "calculator"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "calculator_os9t",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-calculator.svg"
+  },
+  {
+   "nome": "ud-currency-conversion",
+   "prioridade": 75,
+   "descricao": "ilustração currency conversion (unDraw)",
+   "tags": [
+    "calculator",
+    "ilustração",
+    "currency",
+    "conversion"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "currency-conversion_933g",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-currency-conversion.svg"
+  },
+  {
+   "nome": "ud-data-processing",
+   "prioridade": 75,
+   "descricao": "ilustração data processing (unDraw)",
+   "tags": [
+    "calculator",
+    "ilustração",
+    "data",
+    "processing"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "data-processing_ohfw",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-data-processing.svg"
+  },
+  {
+   "nome": "ud-business-pitch",
+   "prioridade": 75,
+   "descricao": "ilustração business pitch (unDraw)",
+   "tags": [
+    "business",
+    "ilustração",
+    "business",
+    "pitch"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "business-pitch_h9yw",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-business-pitch.svg"
+  },
+  {
+   "nome": "ud-business-plan",
+   "prioridade": 75,
+   "descricao": "ilustração business plan (unDraw)",
+   "tags": [
+    "business",
+    "ilustração",
+    "business",
+    "plan"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "business-plan_zrf7",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-business-plan.svg"
+  },
+  {
+   "nome": "ud-business-chart",
+   "prioridade": 75,
+   "descricao": "ilustração business chart (unDraw)",
+   "tags": [
+    "business",
+    "ilustração",
+    "business",
+    "chart"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "business-chart_coy5",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-business-chart.svg"
+  },
+  {
+   "nome": "ud-printing-invoices",
+   "prioridade": 75,
+   "descricao": "ilustração printing invoices (unDraw)",
+   "tags": [
+    "accounting",
+    "ilustração",
+    "printing",
+    "invoices"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "printing-invoices_g6c9",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-printing-invoices.svg"
+  },
+  {
+   "nome": "ud-revenue-analysis",
+   "prioridade": 75,
+   "descricao": "ilustração revenue analysis (unDraw)",
+   "tags": [
+    "accounting",
+    "ilustração",
+    "revenue",
+    "analysis"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "undraw.co",
+    "nome": "revenue-analysis_fjh2",
+    "cor": "#10B981",
+    "licenca": "unDraw License — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:18"
+   },
+   "arquivo": "motor/acervo/svg/ud-revenue-analysis.svg"
+  },
+  {
+   "nome": "ic-tabler-arrow-right-verde",
+   "prioridade": 75,
+   "descricao": "ícone arrow-right (tabler)",
+   "tags": [
+    "arrow right",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "arrow-right",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-arrow-right-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-arrow-down-verde",
+   "prioridade": 75,
+   "descricao": "ícone arrow-down (tabler)",
+   "tags": [
+    "arrow down",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "arrow-down",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-arrow-down-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-arrow-up-right-verde",
+   "prioridade": 75,
+   "descricao": "ícone arrow-up-right (tabler)",
+   "tags": [
+    "arrow up right",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "arrow-up-right",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-arrow-up-right-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-arrow-big-right-lines-verde",
+   "prioridade": 75,
+   "descricao": "ícone arrow-big-right-lines (tabler)",
+   "tags": [
+    "arrow big right lines",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "arrow-big-right-lines",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-arrow-big-right-lines-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-check-verde",
+   "prioridade": 75,
+   "descricao": "ícone check (tabler)",
+   "tags": [
+    "check",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "check",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-check-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-circle-check-verde",
+   "prioridade": 75,
+   "descricao": "ícone circle-check (tabler)",
+   "tags": [
+    "circle check",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "circle-check",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-circle-check-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-x-verde",
+   "prioridade": 75,
+   "descricao": "ícone x (tabler)",
+   "tags": [
+    "x",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "x",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-x-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-circle-x-verde",
+   "prioridade": 75,
+   "descricao": "ícone circle-x (tabler)",
+   "tags": [
+    "circle x",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "circle-x",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-circle-x-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-alert-triangle-verde",
+   "prioridade": 75,
+   "descricao": "ícone alert-triangle (tabler)",
+   "tags": [
+    "alert triangle",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "alert-triangle",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-alert-triangle-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-percentage-verde",
+   "prioridade": 75,
+   "descricao": "ícone percentage (tabler)",
+   "tags": [
+    "percentage",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "percentage",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-percentage-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-receipt-verde",
+   "prioridade": 75,
+   "descricao": "ícone receipt (tabler)",
+   "tags": [
+    "receipt",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "receipt",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-receipt-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-calculator-verde",
+   "prioridade": 75,
+   "descricao": "ícone calculator (tabler)",
+   "tags": [
+    "calculator",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "calculator",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-calculator-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-calendar-event-verde",
+   "prioridade": 75,
+   "descricao": "ícone calendar-event (tabler)",
+   "tags": [
+    "calendar event",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "calendar-event",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-calendar-event-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-clock-verde",
+   "prioridade": 75,
+   "descricao": "ícone clock (tabler)",
+   "tags": [
+    "clock",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "clock",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-clock-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-file-invoice-verde",
+   "prioridade": 75,
+   "descricao": "ícone file-invoice (tabler)",
+   "tags": [
+    "file invoice",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "file-invoice",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-file-invoice-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-report-money-verde",
+   "prioridade": 75,
+   "descricao": "ícone report-money (tabler)",
+   "tags": [
+    "report money",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "report-money",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-report-money-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-building-store-verde",
+   "prioridade": 75,
+   "descricao": "ícone building-store (tabler)",
+   "tags": [
+    "building store",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "building-store",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-building-store-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-shopping-cart-verde",
+   "prioridade": 75,
+   "descricao": "ícone shopping-cart (tabler)",
+   "tags": [
+    "shopping cart",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "shopping-cart",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-shopping-cart-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-credit-card-verde",
+   "prioridade": 75,
+   "descricao": "ícone credit-card (tabler)",
+   "tags": [
+    "credit card",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "credit-card",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-credit-card-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-cash-verde",
+   "prioridade": 75,
+   "descricao": "ícone cash (tabler)",
+   "tags": [
+    "cash",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "cash",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-cash-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-coin-verde",
+   "prioridade": 75,
+   "descricao": "ícone coin (tabler)",
+   "tags": [
+    "coin",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "coin",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-coin-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-chart-bar-verde",
+   "prioridade": 75,
+   "descricao": "ícone chart-bar (tabler)",
+   "tags": [
+    "chart bar",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "chart-bar",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-chart-bar-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-chart-line-verde",
+   "prioridade": 75,
+   "descricao": "ícone chart-line (tabler)",
+   "tags": [
+    "chart line",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "chart-line",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-chart-line-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-trending-up-verde",
+   "prioridade": 75,
+   "descricao": "ícone trending-up (tabler)",
+   "tags": [
+    "trending up",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "trending-up",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-trending-up-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-trending-down-verde",
+   "prioridade": 75,
+   "descricao": "ícone trending-down (tabler)",
+   "tags": [
+    "trending down",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "trending-down",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-trending-down-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-scale-verde",
+   "prioridade": 75,
+   "descricao": "ícone scale (tabler)",
+   "tags": [
+    "scale",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "scale",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-scale-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-gavel-verde",
+   "prioridade": 75,
+   "descricao": "ícone gavel (tabler)",
+   "tags": [
+    "gavel",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "gavel",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-gavel-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-hand-finger-right-verde",
+   "prioridade": 75,
+   "descricao": "ícone hand-finger-right (tabler)",
+   "tags": [
+    "hand finger right",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "hand-finger-right",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-hand-finger-right-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-sparkles-verde",
+   "prioridade": 75,
+   "descricao": "ícone sparkles (tabler)",
+   "tags": [
+    "sparkles",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "sparkles",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-sparkles-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-bolt-verde",
+   "prioridade": 75,
+   "descricao": "ícone bolt (tabler)",
+   "tags": [
+    "bolt",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "bolt",
+    "cor": "#10B981",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-bolt-verde.svg"
+  },
+  {
+   "nome": "ic-tabler-trending-up-coral",
+   "prioridade": 75,
+   "descricao": "ícone trending-up (tabler)",
+   "tags": [
+    "trending up",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "trending-up",
+    "cor": "#E5484D",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-trending-up-coral.svg"
+  },
+  {
+   "nome": "ic-tabler-alert-triangle-coral",
+   "prioridade": 75,
+   "descricao": "ícone alert-triangle (tabler)",
+   "tags": [
+    "alert triangle",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "alert-triangle",
+    "cor": "#E5484D",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-alert-triangle-coral.svg"
+  },
+  {
+   "nome": "ic-tabler-x-coral",
+   "prioridade": 75,
+   "descricao": "ícone x (tabler)",
+   "tags": [
+    "x",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "x",
+    "cor": "#E5484D",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-x-coral.svg"
+  },
+  {
+   "nome": "ic-tabler-circle-x-coral",
+   "prioridade": 75,
+   "descricao": "ícone circle-x (tabler)",
+   "tags": [
+    "circle x",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "circle-x",
+    "cor": "#E5484D",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-circle-x-coral.svg"
+  },
+  {
+   "nome": "ic-tabler-arrow-up-coral",
+   "prioridade": 75,
+   "descricao": "ícone arrow-up (tabler)",
+   "tags": [
+    "arrow up",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "arrow-up",
+    "cor": "#E5484D",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-arrow-up-coral.svg"
+  },
+  {
+   "nome": "ic-tabler-flame-coral",
+   "prioridade": 75,
+   "descricao": "ícone flame (tabler)",
+   "tags": [
+    "flame",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "flame",
+    "cor": "#E5484D",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-flame-coral.svg"
+  },
+  {
+   "nome": "ic-tabler-arrow-right-tinta",
+   "prioridade": 75,
+   "descricao": "ícone arrow-right (tabler)",
+   "tags": [
+    "arrow right",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "arrow-right",
+    "cor": "#0B1F3A",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-arrow-right-tinta.svg"
+  },
+  {
+   "nome": "ic-tabler-check-tinta",
+   "prioridade": 75,
+   "descricao": "ícone check (tabler)",
+   "tags": [
+    "check",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "check",
+    "cor": "#0B1F3A",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-check-tinta.svg"
+  },
+  {
+   "nome": "ic-tabler-x-tinta",
+   "prioridade": 75,
+   "descricao": "ícone x (tabler)",
+   "tags": [
+    "x",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "x",
+    "cor": "#0B1F3A",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-x-tinta.svg"
+  },
+  {
+   "nome": "ic-tabler-percentage-tinta",
+   "prioridade": 75,
+   "descricao": "ícone percentage (tabler)",
+   "tags": [
+    "percentage",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "percentage",
+    "cor": "#0B1F3A",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-percentage-tinta.svg"
+  },
+  {
+   "nome": "ic-tabler-calculator-tinta",
+   "prioridade": 75,
+   "descricao": "ícone calculator (tabler)",
+   "tags": [
+    "calculator",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "calculator",
+    "cor": "#0B1F3A",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-calculator-tinta.svg"
+  },
+  {
+   "nome": "ic-tabler-receipt-tinta",
+   "prioridade": 75,
+   "descricao": "ícone receipt (tabler)",
+   "tags": [
+    "receipt",
+    "ícone"
+   ],
+   "status": "faltando",
+   "fonte": {
+    "site": "api.iconify.design",
+    "colecao": "tabler",
+    "nome": "receipt",
+    "cor": "#0B1F3A",
+    "licenca": "MIT — uso comercial sem crédito",
+    "baixado_em": "2026-11-26 02:19"
+   },
+   "arquivo": "motor/acervo/svg/ic-tabler-receipt-tinta.svg"
+  }
+ ]
+}
